@@ -315,843 +315,955 @@
   "source": "https://freesound.org/people/craigsmith/sounds/437949/"
  },
  {
-  "file": "audio/ar/eye.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
- },
- {
-  "file": "audio/en/banana.mp3",
-  "title": "Common Voice English: One of her hit songs is Nanas Banana.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/corn.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
- },
- {
-  "file": "audio/en/cucumber.mp3",
-  "title": "Common Voice English: The two major varieties are fresh cucumber soup and pickled cucumber soup.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/eye.mp3",
-  "title": "Common Voice English: These include Hawk's Eye, Kou Taiki, and Loof Merrow.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/foot.mp3",
-  "title": "Common Voice English: All tracks by foot.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/garlic.mp3",
-  "title": "Common Voice English: Variants may include garlic, spring onions, or peppers, or vinegar instead of lemon juice.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/grapes.mp3",
-  "title": "Common Voice English: This trait gives \"Vitis labrusca\" the name of \"slip skin\" grapes.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/pear.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
- },
- {
-  "file": "audio/en/pineapple.mp3",
-  "title": "Common Voice English: Other flavours have also been sold including black cherry and pineapple.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/potato.mp3",
-  "title": "Common Voice English: It is made from sour, salted cucumbers and potato.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/watermelon.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
- },
- {
   "file": "audio/ar/apple.mp3",
-  "title": "Common Voice Arabic: آكل تفاحة.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/banana.mp3",
-  "title": "Common Voice Arabic: أتحب التفاح أكثر أم الموز ؟",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/ear.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
- },
- {
-  "file": "audio/ar/finger.mp3",
-  "title": "Common Voice Arabic: كان أول ما لفت انتباهه هي بصمة الإصبع على الزجاج.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/foot.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
- },
- {
-  "file": "audio/ar/grapes.mp3",
-  "title": "Common Voice Arabic: هل تعلم أن العنب ينفجر عند وضعه في الميكروويف.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/hair.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
- },
- {
-  "file": "audio/ar/hand.mp3",
-  "title": "Common Voice Arabic: عاد إلى كرة اليد.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/lemon.mp3",
-  "title": "Common Voice Arabic: العدد في الليمون",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/mouth.mp3",
-  "title": "Common Voice Arabic: لو كان للأفلاك نطق أو فم",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/nose.mp3",
-  "title": "Common Voice Arabic: والتهاب الحلق واحتقان الأنف واحمرار العينين",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/orange.mp3",
-  "title": "Common Voice Arabic: أعطني برتقالة.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/pear.mp3",
-  "title": "Common Voice Arabic: هذه كمثرى",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/pineapple.mp3",
-  "title": "Common Voice Arabic: يحب توم كعكة الأناناس المقلوبة كثيرا.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/strawberry.mp3",
-  "title": "Common Voice Arabic: هي تحب الفراولة وأختها تحب التفاح.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/tongue.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
- },
- {
-  "file": "audio/ar/watermelon.mp3",
-  "title": "Common Voice Arabic: أحب أكل البطيخ.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/carrot.mp3",
-  "title": "Common Voice Arabic: أحبُ الجزر",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/tomato.mp3",
-  "title": "Common Voice Arabic: هل يحب توم الطماطم ؟",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/cucumber.mp3",
-  "title": "Common Voice Arabic: لم يكن لديَّ خيار.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/potato.mp3",
-  "title": "Common Voice Arabic: البطاطس رخيصة.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/onion.mp3",
-  "title": "Common Voice Arabic: دمعت عيناي وأنا أقطع البصل.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/eggplant.mp3",
-  "title": "Common Voice Arabic: والباذنجان هو بالضبط نفس الشيء مثل الباذنجان",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/garlic.mp3",
-  "title": "Common Voice Arabic: الرائحة من مميزات الثوم.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/bismillah.mp3",
-  "title": "Common Voice Arabic: بِسْمِ اللهِ الرَّحْمنِ الرَّحِيمِ.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/wash_hands.mp3",
-  "title": "Common Voice Arabic: اِغسل يديك.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/wash_face.mp3",
-  "title": "Common Voice Arabic: إغسل وجهك.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/wipe_head.mp3",
-  "title": "Common Voice Arabic: حق الناس مثل وجع الرأس.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/wash_feet.mp3",
-  "title": "Common Voice Arabic: اِغسل رجليك.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/qiyam.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
- },
- {
-  "file": "audio/ar/takbir.mp3",
-  "title": "Common Voice Arabic: الله أكبر!",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/fatiha.mp3",
-  "title": "Common Voice Arabic: الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/sujud.mp3",
-  "title": "Common Voice Arabic: ومن الليل فسبحه وأدبار السجود",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/sit.mp3",
-  "title": "Common Voice Arabic: .علينا الجلوس",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/tashahhud.mp3",
-  "title": "Common Voice Arabic: تقبل مني أطيب التحيات.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/shahada.mp3",
-  "title": "Common Voice Arabic: لا إله إلا الله محمد رسول الله.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/salah.mp3",
-  "title": "Common Voice Arabic: الَّذِينَ يُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/zakat.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
- },
- {
-  "file": "audio/ar/sawm.mp3",
-  "title": "Common Voice Arabic: لا تقف بعد عزم شهر الصيام",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/hajj.mp3",
-  "title": "Common Voice Arabic: ذهب سامي إلى المملكة العربيّة السّعوديّة لأداء الحجّ.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/salam.mp3",
-  "title": "Common Voice Arabic: السلامُ عليكُم.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/hamd.mp3",
-  "title": "Common Voice Arabic: الحمد لله.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/subhan.mp3",
-  "title": "Common Voice Arabic: سبحان الله.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/mashallah.mp3",
-  "title": "Common Voice Arabic: ما شاء الله!",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/inshallah.mp3",
-  "title": "Common Voice Arabic: إن شآء الله هدية الألباب في جواهر الآداب",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/jazak.mp3",
-  "title": "Common Voice Arabic: جزاك الله خيرا.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/istighfar.mp3",
-  "title": "Common Voice Arabic: أستغفر الله.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/yarhamuk.mp3",
-  "title": "Common Voice Arabic: يرحمك الله!",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/sleep.mp3",
-  "title": "Common Voice Arabic: تصبح على خير.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/rain.mp3",
-  "title": "Common Voice Arabic: المطر رائع.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/fajr.mp3",
-  "title": "Common Voice Arabic: ضبط سامي منبّهه كي يستيقظ لصلاة الفجر.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/dhuhr.mp3",
-  "title": "Common Voice Arabic: اقعد مستقيم الظهر.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
   "file": "audio/ar/asr.mp3",
-  "title": "Common Voice Arabic: نعيش في العصر النووي.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/ar/maghrib.mp3",
-  "title": "Common Voice Arabic: وَلِأَهْلِ الْمَغْرِبِ زِيًّا مَأْلُوفًا",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/banana.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/ar/isha.mp3",
-  "title": "Common Voice Arabic: .إنها تتناول العشاء",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/bismillah.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/ar/honesty.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
+  "file": "audio/ar/carrot.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/ar/help.mp3",
-  "title": "Common Voice Arabic: .صرخت طالبة المساعدة",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/share.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
- },
- {
-  "file": "audio/ar/smile.mp3",
-  "title": "Common Voice Arabic: توم إبتسم.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/cauliflower.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
   "file": "audio/ar/clean.mp3",
-  "title": "Common Voice Arabic: القطط حيوانات في غاية النظافة.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/ar/mercy.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
+  "file": "audio/ar/corn.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/ar/thanks.mp3",
-  "title": "Common Voice Arabic: شكراً لك!",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/cucumber.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/ar/patience.mp3",
-  "title": "ClArTTS: Classical Arabic speech corpus",
-  "author": "Kulkarni et al., MBZUAI",
-  "license": "CC BY 4.0",
-  "source": "https://huggingface.co/datasets/MBZUAI/ClArTTS"
+  "file": "audio/ar/dhuhr.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/ar/hilal.mp3",
-  "title": "Common Voice Arabic: لاح الهلال كما تعوج مرهفا",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/ear.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/ar/iftar.mp3",
-  "title": "Common Voice Arabic: سوف تحضر اختى الإفطار.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/ar/quran.mp3",
-  "title": "Common Voice Arabic: وَأَنْزَلَ فِي ذَلِكَ الْقُرْآنَ",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/eggplant.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
   "file": "audio/ar/eid.mp3",
-  "title": "Common Voice Arabic: العيد أقبل زاهيا مستأنسا",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/honesty.mp3",
-  "title": "Common Voice English: Others lauded what they saw as the plays' honesty.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/eye.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/help.mp3",
-  "title": "Common Voice English: Help! It's the beast from the deep.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/fajr.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/share.mp3",
-  "title": "Common Voice English: Share",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/fanous.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/smile.mp3",
-  "title": "Common Voice English: Smile.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/fatiha.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/clean.mp3",
-  "title": "Common Voice English: Both fish require clear, clean, continually flowing water with a stable temperature.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/finger.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/mercy.mp3",
-  "title": "Common Voice English: Keene never forgot his kindness.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/fitr.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/thanks.mp3",
-  "title": "Common Voice English: Thank you, good night.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/foot.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/patience.mp3",
-  "title": "Common Voice English: Thank you all for your patience.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/garlic.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/hilal.mp3",
-  "title": "Common Voice English: Howitt Crescent, a residential road in the town, was named after her.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/grapes.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/quran.mp3",
-  "title": "Common Voice English: This is prohibited by the Quran.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/hair.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/fanous.mp3",
-  "title": "Common Voice English: Behind the gable, and rising to a greater height is an octagonal lantern.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/hajj.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/ear.mp3",
-  "title": "Common Voice English: Meg's dog, with one glass eye, missing one ear.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/hamd.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/hair.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
+  "file": "audio/ar/hand.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/nose.mp3",
-  "title": "Common Voice English: Respirator masks needed to cover the mouth and nose.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/help.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/mouth.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
+  "file": "audio/ar/hilal.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/hand.mp3",
-  "title": "Common Voice English: Hand.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/honesty.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/tongue.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
+  "file": "audio/ar/iftar.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/finger.mp3",
-  "title": "Common Voice English: Another type of hand piercing is across the top of the finger.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/ar/inshallah.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/isha.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/istighfar.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/jazak.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/lemon.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/maghrib.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/mashallah.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/mercy.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/mouth.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/nose.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/onion.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/orange.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/patience.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/pear.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/permission.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/pineapple.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/potato.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/qiyam.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/quran.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/rain.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/ride.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/rinse_mouth.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/rinse_nose.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/rise.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/ruku.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/salah.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/salam.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/sawm.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/shahada.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/share.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/sit.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/siyam.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/sleep.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/smile.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/strawberry.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/subhan.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/suhoor.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/sujud.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/takbir.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/tarawih.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/tashahhud.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/taslim.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/thanks.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/tomato.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/tongue.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/wash_arms.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/wash_face.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/wash_feet.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/wash_hands.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/watermelon.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/wipe_ears.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/wipe_head.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/yarhamuk.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/zakat.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
   "file": "audio/en/apple.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/orange.mp3",
-  "title": "Common Voice English: The Torino Scale also uses a color code scale: white, green, yellow, orange, red.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/strawberry.mp3",
-  "title": "Common Voice English: Customers at the store could choose between strawberry, raspberry, sarsaparilla, and cream soda.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/lemon.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
+  "file": "audio/en/banana.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
   "file": "audio/en/carrot.mp3",
-  "title": "Common Voice English: He has written material for Jasper Carrot.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/tomato.mp3",
-  "title": "Common Voice English: Then the same is done with the tomato.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/onion.mp3",
-  "title": "Common Voice English: It is usually flavored with onion, black pepper, and marjoram.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/eggplant.mp3",
-  "title": "Common Voice English: There is also a negative item, the eggplant, which drains Higgins' life meter.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
   "file": "audio/en/cauliflower.mp3",
-  "title": "Common Voice English: \"Gobi\", sometimes spelled \"gobhi,\" is Hindi for \"cauliflower.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/wash_hands.mp3",
-  "title": "Common Voice English: Wash your hands of me.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/en/clean.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/rinse_mouth.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
+  "file": "audio/en/corn.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/wash_face.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
+  "file": "audio/en/cucumber.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/wash_feet.mp3",
-  "title": "Common Voice English: Near the village, the women meet the men and wash their feet.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/en/ear.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/qiyam.mp3",
-  "title": "Common Voice English: Stand Up!",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/en/eggplant.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/ruku.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
+  "file": "audio/en/eye.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/rise.mp3",
-  "title": "Common Voice English: If a battle should rise up against me, in this shall I be confident.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/sujud.mp3",
-  "title": "Common Voice English: In its early life it stands erect, but soon becomes prostrate.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/sit.mp3",
-  "title": "LibriTTS-R: read English speech corpus",
-  "author": "Koizumi et al.",
-  "license": "CC BY 4.0",
-  "source": "https://www.openslr.org/141/"
- },
- {
-  "file": "audio/en/salah.mp3",
-  "title": "Common Voice English: I know this prayer.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/zakat.mp3",
-  "title": "Common Voice English: The practice of Islamic state-administered \"zakat\" was short-lived in Medina.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
- },
- {
-  "file": "audio/en/hajj.mp3",
-  "title": "Common Voice English: Muslim devotee he made his pilgrimage to Mecca.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/en/fanous.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
   "file": "audio/en/fasting.mp3",
-  "title": "Common Voice English: Its name in Irish means Island of Fasting.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
-  "file": "audio/en/sawm.mp3",
-  "title": "Common Voice English: Its name in Irish means Island of Fasting.",
-  "author": "Common Voice contributors",
-  "license": "CC0 1.0",
-  "source": "https://commonvoice.mozilla.org"
+  "file": "audio/en/finger.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/foot.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/garlic.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/grapes.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/hair.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/hajj.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/hand.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/help.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/hilal.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/honesty.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/lemon.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/mercy.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/mouth.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/nose.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/onion.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/orange.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/patience.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/pear.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/permission.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/pineapple.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/potato.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/qiyam.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/rinse_mouth.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/rinse_nose.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/rise.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/salah.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/share.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/sit.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/smile.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/strawberry.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/thanks.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/tomato.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/tongue.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/wash_arms.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/wash_face.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/wash_feet.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/wash_hands.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/watermelon.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/wipe_ears.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/wipe_head.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  }
 ]

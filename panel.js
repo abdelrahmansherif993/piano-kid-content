@@ -219,7 +219,7 @@ function preview(age = 'toddler', lang = 'ar', at = null) {
   const b = s ? (baby ? c.color || s.color : mix(c.color || s.color, 20)) : baby ? '#FFC928' : '#EFE8FF';
   sheet.innerHTML = `<div class="head"><h2>معاينة</h2><button data-do="close">إغلاق</button></div>
 <div class="row">${[['baby', '٠ - ٢'], ['toddler', '٢ - ٥']].map(([v, t]) => `<button data-p="${v},${lang}" class="${v === age ? 'go' : ''}">${t} سنوات</button>`).join('')}${LANGS.map(v => `<button data-p="${age},${v}" class="${v === lang ? 'go' : ''}">${LANG[v]}</button>`).join('')}</div>
-<div class="phone" dir="${lang === 'ar' ? 'rtl' : 'ltr'}" style="--b:${h(b)}"><div class="grid ${baby && s ? 'baby' : ''}">${list.map((it, i) => `<button class="tile" style="--c:${h(s ? (baby ? '#fff' : KEYS[i % 9]) : it.color)}" data-t="${i}" aria-label="${h(it[lang])}">${pic(it.image || it.cover)}${s && baby ? '' : `<span class="n">${c?.ordered ? (lang === 'ar' ? count(i + 1) : i + 1) + ' ' : ''}${h(it[lang])}</span>`}</button>`).join('')}</div>
+<div class="phone" dir="${lang === 'ar' ? 'rtl' : 'ltr'}" style="--b:${h(b)}"><div class="grid ${baby && s ? 'baby' : ''}">${list.map((it, i) => `<button class="tile" style="--c:${h(s ? (baby ? '#fff' : KEYS[i % 9]) : it.color)}" data-t="${i}" aria-label="${h(it[lang])}">${pic(it.image || it.cover)}<span class="n">${c?.ordered ? (lang === 'ar' ? count(i + 1) : i + 1) + ' ' : ''}${h(it[lang])}</span></button>`).join('')}</div>
 ${s ? `<div class="row"><button data-t="home">الأقسام</button>${cats.length > 1 ? cats.map((x, i) => `<button data-t="c${i}" ${i === at[1] ? 'class="go"' : ''}>${h(x[lang])}</button>`).join('') : ''}</div>` : ''}</div>`;
   sheet.onclick = e => {
     const p = e.target.closest('[data-p]'), t = e.target.closest('[data-t]');

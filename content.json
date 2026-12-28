@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 1798454455,
+ "version": 1798481358,
  "sections": [
   {
    "id": "words",
@@ -242,7 +242,10 @@
         "ar": "سبحان الذي سخّر لنا هذا",
         "en": "سبحان الذي سخّر لنا هذا"
        },
-       "audio": {}
+       "audio": {
+        "ar": "audio/ar/ride.mp3",
+        "en": "audio/ar/ride.mp3"
+       }
       },
       {
        "id": "rain",
@@ -402,6 +405,7 @@
        "en": "Rinse mouth",
        "image": "scenes/wudu/rinse_mouth.json",
        "audio": {
+        "ar": "audio/ar/rinse_mouth.mp3",
         "en": "audio/en/rinse_mouth.mp3"
        }
       },
@@ -410,7 +414,10 @@
        "ar": "الاستنشاق",
        "en": "Rinse nose",
        "image": "scenes/wudu/rinse_nose.json",
-       "audio": {}
+       "audio": {
+        "ar": "audio/ar/rinse_nose.mp3",
+        "en": "audio/en/rinse_nose.mp3"
+       }
       },
       {
        "id": "wash_face",
@@ -427,7 +434,10 @@
        "ar": "غسل الذراعين",
        "en": "Wash arms",
        "image": "scenes/wudu/wash_arms.json",
-       "audio": {}
+       "audio": {
+        "ar": "audio/ar/wash_arms.mp3",
+        "en": "audio/en/wash_arms.mp3"
+       }
       },
       {
        "id": "wipe_head",
@@ -435,7 +445,8 @@
        "en": "Wipe head",
        "image": "scenes/wudu/wipe_head.json",
        "audio": {
-        "ar": "audio/ar/wipe_head.mp3"
+        "ar": "audio/ar/wipe_head.mp3",
+        "en": "audio/en/wipe_head.mp3"
        }
       },
       {
@@ -443,7 +454,10 @@
        "ar": "مسح الأذنين",
        "en": "Wipe ears",
        "image": "scenes/wudu/wipe_ears.json",
-       "audio": {}
+       "audio": {
+        "ar": "audio/ar/wipe_ears.mp3",
+        "en": "audio/en/wipe_ears.mp3"
+       }
       },
       {
        "id": "wash_feet",
@@ -517,7 +531,11 @@
        "en": "Ruku",
        "image": "scenes/salah/ruku.json",
        "audio": {
-        "en": "audio/en/ruku.mp3"
+        "ar": "audio/ar/ruku.mp3",
+        "en": "audio/ar/ruku.mp3"
+       },
+       "say": {
+        "en": "الركوع"
        }
       },
       {
@@ -526,6 +544,7 @@
        "en": "Rise",
        "image": "scenes/salah/rise.json",
        "audio": {
+        "ar": "audio/ar/rise.mp3",
         "en": "audio/en/rise.mp3"
        }
       },
@@ -536,7 +555,10 @@
        "image": "scenes/salah/sujud.json",
        "audio": {
         "ar": "audio/ar/sujud.mp3",
-        "en": "audio/en/sujud.mp3"
+        "en": "audio/ar/sujud.mp3"
+       },
+       "say": {
+        "en": "السجود"
        }
       },
       {
@@ -573,8 +595,8 @@
         "en": "السلام عليكم ورحمة الله"
        },
        "audio": {
-        "ar": "audio/ar/salam.mp3",
-        "en": "audio/ar/salam.mp3"
+        "ar": "audio/ar/taslim.mp3",
+        "en": "audio/ar/taslim.mp3"
        }
       }
      ]
@@ -626,7 +648,10 @@
        "image": "scenes/pillars/zakat.json",
        "audio": {
         "ar": "audio/ar/zakat.mp3",
-        "en": "audio/en/zakat.mp3"
+        "en": "audio/ar/zakat.mp3"
+       },
+       "say": {
+        "en": "الزكاة"
        }
       },
       {
@@ -636,7 +661,7 @@
        "image": "scenes/pillars/sawm.json",
        "audio": {
         "ar": "audio/ar/sawm.mp3",
-        "en": "audio/en/sawm.mp3"
+        "en": "audio/en/fasting.mp3"
        }
       },
       {
@@ -741,7 +766,10 @@
        "ar": "الاستئذان",
        "en": "Asking first",
        "image": "scenes/manners/permission.json",
-       "audio": {}
+       "audio": {
+        "ar": "audio/ar/permission.mp3",
+        "en": "audio/en/permission.mp3"
+       }
       },
       {
        "id": "patience",
@@ -785,7 +813,13 @@
        "ar": "السحور",
        "en": "Suhoor",
        "image": "scenes/ramadan/suhoor.json",
-       "audio": {}
+       "audio": {
+        "ar": "audio/ar/suhoor.mp3",
+        "en": "audio/ar/suhoor.mp3"
+       },
+       "say": {
+        "en": "السحور"
+       }
       },
       {
        "id": "sawm",
@@ -793,7 +827,7 @@
        "en": "Fasting",
        "image": "scenes/ramadan/sawm.json",
        "audio": {
-        "ar": "audio/ar/sawm.mp3",
+        "ar": "audio/ar/siyam.mp3",
         "en": "audio/en/fasting.mp3"
        }
       },
@@ -805,6 +839,9 @@
        "audio": {
         "ar": "audio/ar/iftar.mp3",
         "en": "audio/ar/iftar.mp3"
+       },
+       "say": {
+        "en": "الإفطار"
        }
       },
       {
@@ -812,7 +849,13 @@
        "ar": "التراويح",
        "en": "Tarawih",
        "image": "scenes/ramadan/tarawih.json",
-       "audio": {}
+       "audio": {
+        "ar": "audio/ar/tarawih.mp3",
+        "en": "audio/ar/tarawih.mp3"
+       },
+       "say": {
+        "en": "التراويح"
+       }
       },
       {
        "id": "quran",
@@ -821,7 +864,10 @@
        "image": "scenes/ramadan/quran.json",
        "audio": {
         "ar": "audio/ar/quran.mp3",
-        "en": "audio/en/quran.mp3"
+        "en": "audio/ar/quran.mp3"
+       },
+       "say": {
+        "en": "القرآن"
        }
       },
       {
@@ -830,6 +876,7 @@
        "en": "Lantern",
        "image": "scenes/ramadan/fanous.json",
        "audio": {
+        "ar": "audio/ar/fanous.mp3",
         "en": "audio/en/fanous.mp3"
        }
       },
@@ -838,7 +885,13 @@
        "ar": "زكاة الفطر",
        "en": "Zakat al-Fitr",
        "image": "scenes/ramadan/fitr.json",
-       "audio": {}
+       "audio": {
+        "ar": "audio/ar/fitr.mp3",
+        "en": "audio/ar/fitr.mp3"
+       },
+       "say": {
+        "en": "زكاة الفطر"
+       }
       },
       {
        "id": "eid",
@@ -848,6 +901,9 @@
        "audio": {
         "ar": "audio/ar/eid.mp3",
         "en": "audio/ar/eid.mp3"
+       },
+       "say": {
+        "en": "العيد"
        }
       }
      ]
@@ -1221,6 +1277,7 @@
        "en": "Corn",
        "image": "images/corn.jpg",
        "audio": {
+        "ar": "audio/ar/corn.mp3",
         "en": "audio/en/corn.mp3"
        }
       },
@@ -1250,6 +1307,7 @@
        "en": "Cauliflower",
        "image": "images/cauliflower.jpg",
        "audio": {
+        "ar": "audio/ar/cauliflower.mp3",
         "en": "audio/en/cauliflower.mp3"
        }
       }
