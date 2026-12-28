@@ -1,0 +1,1261 @@
+{
+ "schema": 1,
+ "version": 1798454455,
+ "sections": [
+  {
+   "id": "words",
+   "ar": "كلماتي الحلوة",
+   "en": "My good words",
+   "color": "#00796B",
+   "cover": "scenes/words/hamd.json",
+   "categories": [
+    {
+     "id": "words",
+     "ar": "كلماتي الحلوة",
+     "en": "My good words",
+     "cover": "scenes/words/hamd.json",
+     "items": [
+      {
+       "id": "bismillah",
+       "ar": "بسم الله",
+       "en": "Bismillah",
+       "image": "scenes/words/bismillah.json",
+       "say": {
+        "en": "بسم الله"
+       },
+       "audio": {
+        "ar": "audio/ar/bismillah.mp3",
+        "en": "audio/ar/bismillah.mp3"
+       }
+      },
+      {
+       "id": "hamd",
+       "ar": "الحمد لله",
+       "en": "Alhamdulillah",
+       "image": "scenes/words/hamd.json",
+       "say": {
+        "en": "الحمد لله"
+       },
+       "audio": {
+        "ar": "audio/ar/hamd.mp3",
+        "en": "audio/ar/hamd.mp3"
+       }
+      },
+      {
+       "id": "subhan",
+       "ar": "سبحان الله",
+       "en": "Subhan Allah",
+       "image": "scenes/words/subhan.json",
+       "say": {
+        "en": "سبحان الله"
+       },
+       "audio": {
+        "ar": "audio/ar/subhan.mp3",
+        "en": "audio/ar/subhan.mp3"
+       }
+      },
+      {
+       "id": "akbar",
+       "ar": "الله أكبر",
+       "en": "Allahu Akbar",
+       "image": "scenes/words/akbar.json",
+       "say": {
+        "en": "الله أكبر"
+       },
+       "audio": {
+        "ar": "audio/ar/takbir.mp3",
+        "en": "audio/ar/takbir.mp3"
+       }
+      },
+      {
+       "id": "salam",
+       "ar": "السلام عليكم",
+       "en": "Assalamu alaykum",
+       "image": "scenes/words/salam.json",
+       "say": {
+        "en": "السلام عليكم"
+       },
+       "audio": {
+        "ar": "audio/ar/salam.mp3",
+        "en": "audio/ar/salam.mp3"
+       }
+      },
+      {
+       "id": "mashallah",
+       "ar": "ما شاء الله",
+       "en": "Masha Allah",
+       "image": "scenes/words/mashallah.json",
+       "say": {
+        "en": "ما شاء الله"
+       },
+       "audio": {
+        "ar": "audio/ar/mashallah.mp3",
+        "en": "audio/ar/mashallah.mp3"
+       }
+      },
+      {
+       "id": "inshallah",
+       "ar": "إن شاء الله",
+       "en": "In sha Allah",
+       "image": "scenes/words/inshallah.json",
+       "say": {
+        "en": "إن شاء الله"
+       },
+       "audio": {
+        "ar": "audio/ar/inshallah.mp3",
+        "en": "audio/ar/inshallah.mp3"
+       }
+      },
+      {
+       "id": "jazak",
+       "ar": "جزاك الله خيرًا",
+       "en": "Jazak Allahu khayran",
+       "image": "scenes/words/jazak.json",
+       "say": {
+        "en": "جزاك الله خيرًا"
+       },
+       "audio": {
+        "ar": "audio/ar/jazak.mp3",
+        "en": "audio/ar/jazak.mp3"
+       }
+      },
+      {
+       "id": "istighfar",
+       "ar": "أستغفر الله",
+       "en": "Astaghfirullah",
+       "image": "scenes/words/istighfar.json",
+       "say": {
+        "en": "أستغفر الله"
+       },
+       "audio": {
+        "ar": "audio/ar/istighfar.mp3",
+        "en": "audio/ar/istighfar.mp3"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day",
+   "ar": "يومي",
+   "en": "My day",
+   "color": "#C77700",
+   "cover": "scenes/day/wake.json",
+   "categories": [
+    {
+     "id": "day",
+     "ar": "يومي",
+     "en": "My day",
+     "cover": "scenes/day/wake.json",
+     "items": [
+      {
+       "id": "wake",
+       "ar": "الاستيقاظ",
+       "en": "Waking up",
+       "image": "scenes/day/wake.json",
+       "say": {
+        "ar": "الحمد لله",
+        "en": "الحمد لله"
+       },
+       "audio": {
+        "ar": "audio/ar/hamd.mp3",
+        "en": "audio/ar/hamd.mp3"
+       }
+      },
+      {
+       "id": "before_eat",
+       "ar": "قبل الأكل",
+       "en": "Before eating",
+       "image": "scenes/day/before_eat.json",
+       "say": {
+        "ar": "بسم الله",
+        "en": "بسم الله"
+       },
+       "audio": {
+        "ar": "audio/ar/bismillah.mp3",
+        "en": "audio/ar/bismillah.mp3"
+       }
+      },
+      {
+       "id": "after_eat",
+       "ar": "بعد الأكل",
+       "en": "After eating",
+       "image": "scenes/day/after_eat.json",
+       "say": {
+        "ar": "الحمد لله",
+        "en": "الحمد لله"
+       },
+       "audio": {
+        "ar": "audio/ar/hamd.mp3",
+        "en": "audio/ar/hamd.mp3"
+       }
+      },
+      {
+       "id": "sneeze",
+       "ar": "العطس",
+       "en": "Sneezing",
+       "image": "scenes/day/sneeze.json",
+       "say": {
+        "ar": "الحمد لله",
+        "en": "الحمد لله"
+       },
+       "audio": {
+        "ar": "audio/ar/hamd.mp3",
+        "en": "audio/ar/hamd.mp3"
+       }
+      },
+      {
+       "id": "yarhamuk",
+       "ar": "ردّ العطس",
+       "en": "Someone sneezed",
+       "image": "scenes/day/yarhamuk.json",
+       "say": {
+        "ar": "يرحمك الله",
+        "en": "يرحمك الله"
+       },
+       "audio": {
+        "ar": "audio/ar/yarhamuk.mp3",
+        "en": "audio/ar/yarhamuk.mp3"
+       }
+      },
+      {
+       "id": "enter_home",
+       "ar": "دخول البيت",
+       "en": "Coming home",
+       "image": "scenes/day/enter_home.json",
+       "say": {
+        "ar": "السلام عليكم",
+        "en": "السلام عليكم"
+       },
+       "audio": {
+        "ar": "audio/ar/salam.mp3",
+        "en": "audio/ar/salam.mp3"
+       }
+      },
+      {
+       "id": "ride",
+       "ar": "الركوب",
+       "en": "In the car",
+       "image": "scenes/day/ride.json",
+       "say": {
+        "ar": "سبحان الذي سخّر لنا هذا",
+        "en": "سبحان الذي سخّر لنا هذا"
+       },
+       "audio": {}
+      },
+      {
+       "id": "rain",
+       "ar": "المطر",
+       "en": "Rain",
+       "image": "scenes/day/rain.json",
+       "say": {
+        "ar": "اللهم صيّبًا نافعًا",
+        "en": "اللهم صيّبًا نافعًا"
+       },
+       "audio": {
+        "ar": "audio/ar/rain.mp3",
+        "en": "audio/ar/rain.mp3"
+       }
+      },
+      {
+       "id": "sleep",
+       "ar": "النوم",
+       "en": "Going to sleep",
+       "image": "scenes/day/sleep.json",
+       "say": {
+        "ar": "باسمك اللهم أموت وأحيا",
+        "en": "باسمك اللهم أموت وأحيا"
+       },
+       "audio": {
+        "ar": "audio/ar/sleep.mp3",
+        "en": "audio/ar/sleep.mp3"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pray",
+   "ar": "الصلوات الخمس",
+   "en": "Five prayers",
+   "color": "#3F47B5",
+   "cover": "scenes/pray/fajr.json",
+   "categories": [
+    {
+     "id": "pray",
+     "ar": "الصلوات الخمس",
+     "en": "Five prayers",
+     "cover": "scenes/pray/fajr.json",
+     "ordered": true,
+     "items": [
+      {
+       "id": "fajr",
+       "ar": "الفجر",
+       "en": "Fajr",
+       "image": "scenes/pray/fajr.json",
+       "say": {
+        "en": "الفجر"
+       },
+       "audio": {
+        "ar": "audio/ar/fajr.mp3",
+        "en": "audio/ar/fajr.mp3"
+       }
+      },
+      {
+       "id": "dhuhr",
+       "ar": "الظهر",
+       "en": "Dhuhr",
+       "image": "scenes/pray/dhuhr.json",
+       "say": {
+        "en": "الظهر"
+       },
+       "audio": {
+        "ar": "audio/ar/dhuhr.mp3",
+        "en": "audio/ar/dhuhr.mp3"
+       }
+      },
+      {
+       "id": "asr",
+       "ar": "العصر",
+       "en": "Asr",
+       "image": "scenes/pray/asr.json",
+       "say": {
+        "en": "العصر"
+       },
+       "audio": {
+        "ar": "audio/ar/asr.mp3",
+        "en": "audio/ar/asr.mp3"
+       }
+      },
+      {
+       "id": "maghrib",
+       "ar": "المغرب",
+       "en": "Maghrib",
+       "image": "scenes/pray/maghrib.json",
+       "say": {
+        "en": "المغرب"
+       },
+       "audio": {
+        "ar": "audio/ar/maghrib.mp3",
+        "en": "audio/ar/maghrib.mp3"
+       }
+      },
+      {
+       "id": "isha",
+       "ar": "العشاء",
+       "en": "Isha",
+       "image": "scenes/pray/isha.json",
+       "say": {
+        "en": "العشاء"
+       },
+       "audio": {
+        "ar": "audio/ar/isha.mp3",
+        "en": "audio/ar/isha.mp3"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wudu",
+   "ar": "الوضوء",
+   "en": "Wudu",
+   "color": "#00838F",
+   "cover": "scenes/wudu/wash_face.json",
+   "categories": [
+    {
+     "id": "wudu",
+     "ar": "الوضوء",
+     "en": "Wudu",
+     "cover": "scenes/wudu/wash_face.json",
+     "ordered": true,
+     "items": [
+      {
+       "id": "bismillah",
+       "ar": "بسم الله",
+       "en": "Bismillah",
+       "image": "scenes/wudu/bismillah.json",
+       "say": {
+        "en": "بسم الله"
+       },
+       "audio": {
+        "ar": "audio/ar/bismillah.mp3",
+        "en": "audio/ar/bismillah.mp3"
+       }
+      },
+      {
+       "id": "wash_hands",
+       "ar": "غسل الكفين",
+       "en": "Wash hands",
+       "image": "scenes/wudu/wash_hands.json",
+       "audio": {
+        "ar": "audio/ar/wash_hands.mp3",
+        "en": "audio/en/wash_hands.mp3"
+       }
+      },
+      {
+       "id": "rinse_mouth",
+       "ar": "المضمضة",
+       "en": "Rinse mouth",
+       "image": "scenes/wudu/rinse_mouth.json",
+       "audio": {
+        "en": "audio/en/rinse_mouth.mp3"
+       }
+      },
+      {
+       "id": "rinse_nose",
+       "ar": "الاستنشاق",
+       "en": "Rinse nose",
+       "image": "scenes/wudu/rinse_nose.json",
+       "audio": {}
+      },
+      {
+       "id": "wash_face",
+       "ar": "غسل الوجه",
+       "en": "Wash face",
+       "image": "scenes/wudu/wash_face.json",
+       "audio": {
+        "ar": "audio/ar/wash_face.mp3",
+        "en": "audio/en/wash_face.mp3"
+       }
+      },
+      {
+       "id": "wash_arms",
+       "ar": "غسل الذراعين",
+       "en": "Wash arms",
+       "image": "scenes/wudu/wash_arms.json",
+       "audio": {}
+      },
+      {
+       "id": "wipe_head",
+       "ar": "مسح الرأس",
+       "en": "Wipe head",
+       "image": "scenes/wudu/wipe_head.json",
+       "audio": {
+        "ar": "audio/ar/wipe_head.mp3"
+       }
+      },
+      {
+       "id": "wipe_ears",
+       "ar": "مسح الأذنين",
+       "en": "Wipe ears",
+       "image": "scenes/wudu/wipe_ears.json",
+       "audio": {}
+      },
+      {
+       "id": "wash_feet",
+       "ar": "غسل القدمين",
+       "en": "Wash feet",
+       "image": "scenes/wudu/wash_feet.json",
+       "audio": {
+        "ar": "audio/ar/wash_feet.mp3",
+        "en": "audio/en/wash_feet.mp3"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salah",
+   "ar": "الصلاة",
+   "en": "How to pray",
+   "color": "#6A35C9",
+   "cover": "scenes/salah/sujud.json",
+   "categories": [
+    {
+     "id": "salah",
+     "ar": "الصلاة",
+     "en": "How to pray",
+     "cover": "scenes/salah/sujud.json",
+     "ordered": true,
+     "items": [
+      {
+       "id": "qiyam",
+       "ar": "القيام",
+       "en": "Stand",
+       "image": "scenes/salah/qiyam.json",
+       "audio": {
+        "ar": "audio/ar/qiyam.mp3",
+        "en": "audio/en/qiyam.mp3"
+       }
+      },
+      {
+       "id": "takbir",
+       "ar": "التكبير",
+       "en": "Takbir",
+       "image": "scenes/salah/takbir.json",
+       "say": {
+        "ar": "الله أكبر",
+        "en": "الله أكبر"
+       },
+       "audio": {
+        "ar": "audio/ar/takbir.mp3",
+        "en": "audio/ar/takbir.mp3"
+       }
+      },
+      {
+       "id": "fatiha",
+       "ar": "الفاتحة",
+       "en": "Al-Fatiha",
+       "image": "scenes/salah/fatiha.json",
+       "say": {
+        "ar": "الحمد لله رب العالمين",
+        "en": "الحمد لله رب العالمين"
+       },
+       "audio": {
+        "ar": "audio/ar/fatiha.mp3",
+        "en": "audio/ar/fatiha.mp3"
+       }
+      },
+      {
+       "id": "ruku",
+       "ar": "الركوع",
+       "en": "Ruku",
+       "image": "scenes/salah/ruku.json",
+       "audio": {
+        "en": "audio/en/ruku.mp3"
+       }
+      },
+      {
+       "id": "rise",
+       "ar": "الرفع من الركوع",
+       "en": "Rise",
+       "image": "scenes/salah/rise.json",
+       "audio": {
+        "en": "audio/en/rise.mp3"
+       }
+      },
+      {
+       "id": "sujud",
+       "ar": "السجود",
+       "en": "Sujud",
+       "image": "scenes/salah/sujud.json",
+       "audio": {
+        "ar": "audio/ar/sujud.mp3",
+        "en": "audio/en/sujud.mp3"
+       }
+      },
+      {
+       "id": "sit",
+       "ar": "الجلوس",
+       "en": "Sit",
+       "image": "scenes/salah/sit.json",
+       "audio": {
+        "ar": "audio/ar/sit.mp3",
+        "en": "audio/en/sit.mp3"
+       }
+      },
+      {
+       "id": "tashahhud",
+       "ar": "التشهد",
+       "en": "Tashahhud",
+       "image": "scenes/salah/tashahhud.json",
+       "say": {
+        "ar": "التحيات لله",
+        "en": "التحيات لله"
+       },
+       "audio": {
+        "ar": "audio/ar/tashahhud.mp3",
+        "en": "audio/ar/tashahhud.mp3"
+       }
+      },
+      {
+       "id": "taslim",
+       "ar": "التسليم",
+       "en": "Taslim",
+       "image": "scenes/salah/taslim.json",
+       "say": {
+        "ar": "السلام عليكم ورحمة الله",
+        "en": "السلام عليكم ورحمة الله"
+       },
+       "audio": {
+        "ar": "audio/ar/salam.mp3",
+        "en": "audio/ar/salam.mp3"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pillars",
+   "ar": "أركان الإسلام",
+   "en": "Pillars of Islam",
+   "color": "#D84315",
+   "cover": "scenes/pillars/hajj.json",
+   "categories": [
+    {
+     "id": "pillars",
+     "ar": "أركان الإسلام",
+     "en": "Pillars of Islam",
+     "cover": "scenes/pillars/hajj.json",
+     "ordered": true,
+     "items": [
+      {
+       "id": "shahada",
+       "ar": "الشهادتان",
+       "en": "Shahada",
+       "image": "scenes/pillars/shahada.json",
+       "say": {
+        "ar": "لا إله إلا الله محمد رسول الله",
+        "en": "لا إله إلا الله محمد رسول الله"
+       },
+       "audio": {
+        "ar": "audio/ar/shahada.mp3",
+        "en": "audio/ar/shahada.mp3"
+       }
+      },
+      {
+       "id": "salah",
+       "ar": "الصلاة",
+       "en": "Prayer",
+       "image": "scenes/pillars/salah.json",
+       "audio": {
+        "ar": "audio/ar/salah.mp3",
+        "en": "audio/en/salah.mp3"
+       }
+      },
+      {
+       "id": "zakat",
+       "ar": "الزكاة",
+       "en": "Zakat",
+       "image": "scenes/pillars/zakat.json",
+       "audio": {
+        "ar": "audio/ar/zakat.mp3",
+        "en": "audio/en/zakat.mp3"
+       }
+      },
+      {
+       "id": "sawm",
+       "ar": "الصوم",
+       "en": "Fasting",
+       "image": "scenes/pillars/sawm.json",
+       "audio": {
+        "ar": "audio/ar/sawm.mp3",
+        "en": "audio/en/sawm.mp3"
+       }
+      },
+      {
+       "id": "hajj",
+       "ar": "الحج",
+       "en": "Pilgrimage",
+       "image": "scenes/pillars/hajj.json",
+       "audio": {
+        "ar": "audio/ar/hajj.mp3",
+        "en": "audio/en/hajj.mp3"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manners",
+   "ar": "أخلاقي",
+   "en": "My manners",
+   "color": "#C2185B",
+   "cover": "scenes/manners/mercy.json",
+   "categories": [
+    {
+     "id": "manners",
+     "ar": "أخلاقي",
+     "en": "My manners",
+     "cover": "scenes/manners/mercy.json",
+     "items": [
+      {
+       "id": "honesty",
+       "ar": "الصدق",
+       "en": "Honesty",
+       "image": "scenes/manners/honesty.json",
+       "audio": {
+        "ar": "audio/ar/honesty.mp3",
+        "en": "audio/en/honesty.mp3"
+       }
+      },
+      {
+       "id": "help",
+       "ar": "المساعدة",
+       "en": "Help",
+       "image": "scenes/manners/help.json",
+       "audio": {
+        "ar": "audio/ar/help.mp3",
+        "en": "audio/en/help.mp3"
+       }
+      },
+      {
+       "id": "share",
+       "ar": "المشاركة",
+       "en": "Share",
+       "image": "scenes/manners/share.json",
+       "audio": {
+        "ar": "audio/ar/share.mp3",
+        "en": "audio/en/share.mp3"
+       }
+      },
+      {
+       "id": "smile",
+       "ar": "ابتسم",
+       "en": "Smile",
+       "image": "scenes/manners/smile.json",
+       "audio": {
+        "ar": "audio/ar/smile.mp3",
+        "en": "audio/en/smile.mp3"
+       }
+      },
+      {
+       "id": "clean",
+       "ar": "النظافة",
+       "en": "Clean",
+       "image": "scenes/manners/clean.json",
+       "audio": {
+        "ar": "audio/ar/clean.mp3",
+        "en": "audio/en/clean.mp3"
+       }
+      },
+      {
+       "id": "mercy",
+       "ar": "الرحمة",
+       "en": "Kindness",
+       "image": "scenes/manners/mercy.json",
+       "audio": {
+        "ar": "audio/ar/mercy.mp3",
+        "en": "audio/en/mercy.mp3"
+       }
+      },
+      {
+       "id": "thanks",
+       "ar": "شكرًا لك",
+       "en": "Thank you",
+       "image": "scenes/manners/thanks.json",
+       "audio": {
+        "ar": "audio/ar/thanks.mp3",
+        "en": "audio/en/thanks.mp3"
+       }
+      },
+      {
+       "id": "permission",
+       "ar": "الاستئذان",
+       "en": "Asking first",
+       "image": "scenes/manners/permission.json",
+       "audio": {}
+      },
+      {
+       "id": "patience",
+       "ar": "الصبر",
+       "en": "Patience",
+       "image": "scenes/manners/patience.json",
+       "audio": {
+        "ar": "audio/ar/patience.mp3",
+        "en": "audio/en/patience.mp3"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ramadan",
+   "ar": "رمضان والعيد",
+   "en": "Ramadan and Eid",
+   "color": "#4527A0",
+   "cover": "scenes/ramadan/fanous.json",
+   "categories": [
+    {
+     "id": "ramadan",
+     "ar": "رمضان والعيد",
+     "en": "Ramadan and Eid",
+     "cover": "scenes/ramadan/fanous.json",
+     "items": [
+      {
+       "id": "hilal",
+       "ar": "الهلال",
+       "en": "Crescent",
+       "image": "scenes/ramadan/hilal.json",
+       "audio": {
+        "ar": "audio/ar/hilal.mp3",
+        "en": "audio/en/hilal.mp3"
+       }
+      },
+      {
+       "id": "suhoor",
+       "ar": "السحور",
+       "en": "Suhoor",
+       "image": "scenes/ramadan/suhoor.json",
+       "audio": {}
+      },
+      {
+       "id": "sawm",
+       "ar": "الصيام",
+       "en": "Fasting",
+       "image": "scenes/ramadan/sawm.json",
+       "audio": {
+        "ar": "audio/ar/sawm.mp3",
+        "en": "audio/en/fasting.mp3"
+       }
+      },
+      {
+       "id": "iftar",
+       "ar": "الإفطار",
+       "en": "Iftar",
+       "image": "scenes/ramadan/iftar.json",
+       "audio": {
+        "ar": "audio/ar/iftar.mp3",
+        "en": "audio/ar/iftar.mp3"
+       }
+      },
+      {
+       "id": "tarawih",
+       "ar": "التراويح",
+       "en": "Tarawih",
+       "image": "scenes/ramadan/tarawih.json",
+       "audio": {}
+      },
+      {
+       "id": "quran",
+       "ar": "القرآن",
+       "en": "Quran",
+       "image": "scenes/ramadan/quran.json",
+       "audio": {
+        "ar": "audio/ar/quran.mp3",
+        "en": "audio/en/quran.mp3"
+       }
+      },
+      {
+       "id": "fanous",
+       "ar": "الفانوس",
+       "en": "Lantern",
+       "image": "scenes/ramadan/fanous.json",
+       "audio": {
+        "en": "audio/en/fanous.mp3"
+       }
+      },
+      {
+       "id": "fitr",
+       "ar": "زكاة الفطر",
+       "en": "Zakat al-Fitr",
+       "image": "scenes/ramadan/fitr.json",
+       "audio": {}
+      },
+      {
+       "id": "eid",
+       "ar": "العيد",
+       "en": "Eid",
+       "image": "scenes/ramadan/eid.json",
+       "audio": {
+        "ar": "audio/ar/eid.mp3",
+        "en": "audio/ar/eid.mp3"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creation",
+   "ar": "خلق الله",
+   "en": "Allah's creation",
+   "color": "#2E7D32",
+   "cover": "images/cat.jpg",
+   "categories": [
+    {
+     "id": "animals",
+     "ar": "حيوانات",
+     "en": "Animals",
+     "cover": "images/cat.jpg",
+     "color": "#1B8F41",
+     "items": [
+      {
+       "id": "cat",
+       "ar": "قطة",
+       "en": "Cat",
+       "image": "images/cat.jpg",
+       "audio": {
+        "ar": "audio/animals/cat.mp3",
+        "en": "audio/animals/cat.mp3"
+       }
+      },
+      {
+       "id": "dog",
+       "ar": "كلب",
+       "en": "Dog",
+       "image": "images/dog.jpg",
+       "audio": {
+        "ar": "audio/animals/dog.mp3",
+        "en": "audio/animals/dog.mp3"
+       }
+      },
+      {
+       "id": "cow",
+       "ar": "بقرة",
+       "en": "Cow",
+       "image": "images/cow.jpg",
+       "audio": {
+        "ar": "audio/animals/cow.mp3",
+        "en": "audio/animals/cow.mp3"
+       }
+      },
+      {
+       "id": "sheep",
+       "ar": "خروف",
+       "en": "Sheep",
+       "image": "images/sheep.jpg",
+       "audio": {
+        "ar": "audio/animals/sheep.mp3",
+        "en": "audio/animals/sheep.mp3"
+       }
+      },
+      {
+       "id": "horse",
+       "ar": "حصان",
+       "en": "Horse",
+       "image": "images/horse.jpg",
+       "audio": {
+        "ar": "audio/animals/horse.mp3",
+        "en": "audio/animals/horse.mp3"
+       }
+      },
+      {
+       "id": "duck",
+       "ar": "بطة",
+       "en": "Duck",
+       "image": "images/duck.jpg",
+       "audio": {
+        "ar": "audio/animals/duck.mp3",
+        "en": "audio/animals/duck.mp3"
+       }
+      },
+      {
+       "id": "rooster",
+       "ar": "ديك",
+       "en": "Rooster",
+       "image": "images/rooster.jpg",
+       "audio": {
+        "ar": "audio/animals/rooster.mp3",
+        "en": "audio/animals/rooster.mp3"
+       }
+      },
+      {
+       "id": "lion",
+       "ar": "أسد",
+       "en": "Lion",
+       "image": "images/lion.jpg",
+       "audio": {
+        "ar": "audio/animals/lion.mp3",
+        "en": "audio/animals/lion.mp3"
+       }
+      },
+      {
+       "id": "elephant",
+       "ar": "فيل",
+       "en": "Elephant",
+       "image": "images/elephant.jpg",
+       "audio": {
+        "ar": "audio/animals/elephant.mp3",
+        "en": "audio/animals/elephant.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "body",
+     "ar": "الجسم",
+     "en": "Body",
+     "cover": "images/hand.jpg",
+     "color": "#1C7ED6",
+     "items": [
+      {
+       "id": "eye",
+       "ar": "عين",
+       "en": "Eye",
+       "image": "images/eye.jpg",
+       "audio": {
+        "ar": "audio/ar/eye.mp3",
+        "en": "audio/en/eye.mp3"
+       }
+      },
+      {
+       "id": "nose",
+       "ar": "أنف",
+       "en": "Nose",
+       "image": "images/nose.jpg",
+       "audio": {
+        "ar": "audio/ar/nose.mp3",
+        "en": "audio/en/nose.mp3"
+       }
+      },
+      {
+       "id": "mouth",
+       "ar": "فم",
+       "en": "Mouth",
+       "image": "images/mouth.jpg",
+       "audio": {
+        "ar": "audio/ar/mouth.mp3",
+        "en": "audio/en/mouth.mp3"
+       }
+      },
+      {
+       "id": "ear",
+       "ar": "أذن",
+       "en": "Ear",
+       "image": "images/ear.jpg",
+       "audio": {
+        "ar": "audio/ar/ear.mp3",
+        "en": "audio/en/ear.mp3"
+       }
+      },
+      {
+       "id": "hand",
+       "ar": "يد",
+       "en": "Hand",
+       "image": "images/hand.jpg",
+       "audio": {
+        "ar": "audio/ar/hand.mp3",
+        "en": "audio/en/hand.mp3"
+       }
+      },
+      {
+       "id": "foot",
+       "ar": "قدم",
+       "en": "Foot",
+       "image": "images/foot.jpg",
+       "audio": {
+        "ar": "audio/ar/foot.mp3",
+        "en": "audio/en/foot.mp3"
+       }
+      },
+      {
+       "id": "hair",
+       "ar": "شعر",
+       "en": "Hair",
+       "image": "images/hair.jpg",
+       "audio": {
+        "ar": "audio/ar/hair.mp3",
+        "en": "audio/en/hair.mp3"
+       }
+      },
+      {
+       "id": "tongue",
+       "ar": "لسان",
+       "en": "Tongue",
+       "image": "images/tongue.jpg",
+       "audio": {
+        "ar": "audio/ar/tongue.mp3",
+        "en": "audio/en/tongue.mp3"
+       }
+      },
+      {
+       "id": "finger",
+       "ar": "إصبع",
+       "en": "Finger",
+       "image": "images/finger.jpg",
+       "audio": {
+        "ar": "audio/ar/finger.mp3",
+        "en": "audio/en/finger.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "fruits",
+     "ar": "فواكه",
+     "en": "Fruits",
+     "cover": "images/apple.jpg",
+     "color": "#E5342B",
+     "items": [
+      {
+       "id": "apple",
+       "ar": "تفاحة",
+       "en": "Apple",
+       "image": "images/apple.jpg",
+       "audio": {
+        "ar": "audio/ar/apple.mp3",
+        "en": "audio/en/apple.mp3"
+       }
+      },
+      {
+       "id": "banana",
+       "ar": "موز",
+       "en": "Banana",
+       "image": "images/banana.jpg",
+       "audio": {
+        "ar": "audio/ar/banana.mp3",
+        "en": "audio/en/banana.mp3"
+       }
+      },
+      {
+       "id": "orange",
+       "ar": "برتقالة",
+       "en": "Orange",
+       "image": "images/orange.jpg",
+       "audio": {
+        "ar": "audio/ar/orange.mp3",
+        "en": "audio/en/orange.mp3"
+       }
+      },
+      {
+       "id": "strawberry",
+       "ar": "فراولة",
+       "en": "Strawberry",
+       "image": "images/strawberry.jpg",
+       "audio": {
+        "ar": "audio/ar/strawberry.mp3",
+        "en": "audio/en/strawberry.mp3"
+       }
+      },
+      {
+       "id": "grapes",
+       "ar": "عنب",
+       "en": "Grapes",
+       "image": "images/grapes.jpg",
+       "audio": {
+        "ar": "audio/ar/grapes.mp3",
+        "en": "audio/en/grapes.mp3"
+       }
+      },
+      {
+       "id": "watermelon",
+       "ar": "بطيخ",
+       "en": "Watermelon",
+       "image": "images/watermelon.jpg",
+       "audio": {
+        "ar": "audio/ar/watermelon.mp3",
+        "en": "audio/en/watermelon.mp3"
+       }
+      },
+      {
+       "id": "pineapple",
+       "ar": "أناناس",
+       "en": "Pineapple",
+       "image": "images/pineapple.jpg",
+       "audio": {
+        "ar": "audio/ar/pineapple.mp3",
+        "en": "audio/en/pineapple.mp3"
+       }
+      },
+      {
+       "id": "pear",
+       "ar": "كمثرى",
+       "en": "Pear",
+       "image": "images/pear.jpg",
+       "audio": {
+        "ar": "audio/ar/pear.mp3",
+        "en": "audio/en/pear.mp3"
+       }
+      },
+      {
+       "id": "lemon",
+       "ar": "ليمون",
+       "en": "Lemon",
+       "image": "images/lemon.jpg",
+       "audio": {
+        "ar": "audio/ar/lemon.mp3",
+        "en": "audio/en/lemon.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "vegetables",
+     "ar": "خضروات",
+     "en": "Vegetables",
+     "cover": "images/carrot.jpg",
+     "color": "#8E24AA",
+     "items": [
+      {
+       "id": "carrot",
+       "ar": "جزر",
+       "en": "Carrot",
+       "image": "images/carrot.jpg",
+       "audio": {
+        "ar": "audio/ar/carrot.mp3",
+        "en": "audio/en/carrot.mp3"
+       }
+      },
+      {
+       "id": "tomato",
+       "ar": "طماطم",
+       "en": "Tomato",
+       "image": "images/tomato.jpg",
+       "audio": {
+        "ar": "audio/ar/tomato.mp3",
+        "en": "audio/en/tomato.mp3"
+       }
+      },
+      {
+       "id": "cucumber",
+       "ar": "خيار",
+       "en": "Cucumber",
+       "image": "images/cucumber.jpg",
+       "audio": {
+        "ar": "audio/ar/cucumber.mp3",
+        "en": "audio/en/cucumber.mp3"
+       }
+      },
+      {
+       "id": "potato",
+       "ar": "بطاطس",
+       "en": "Potato",
+       "image": "images/potato.jpg",
+       "audio": {
+        "ar": "audio/ar/potato.mp3",
+        "en": "audio/en/potato.mp3"
+       }
+      },
+      {
+       "id": "onion",
+       "ar": "بصل",
+       "en": "Onion",
+       "image": "images/onion.jpg",
+       "audio": {
+        "ar": "audio/ar/onion.mp3",
+        "en": "audio/en/onion.mp3"
+       }
+      },
+      {
+       "id": "corn",
+       "ar": "ذرة",
+       "en": "Corn",
+       "image": "images/corn.jpg",
+       "audio": {
+        "en": "audio/en/corn.mp3"
+       }
+      },
+      {
+       "id": "eggplant",
+       "ar": "باذنجان",
+       "en": "Eggplant",
+       "image": "images/eggplant.jpg",
+       "audio": {
+        "ar": "audio/ar/eggplant.mp3",
+        "en": "audio/en/eggplant.mp3"
+       }
+      },
+      {
+       "id": "garlic",
+       "ar": "ثوم",
+       "en": "Garlic",
+       "image": "images/garlic.jpg",
+       "audio": {
+        "ar": "audio/ar/garlic.mp3",
+        "en": "audio/en/garlic.mp3"
+       }
+      },
+      {
+       "id": "cauliflower",
+       "ar": "قرنبيط",
+       "en": "Cauliflower",
+       "image": "images/cauliflower.jpg",
+       "audio": {
+        "en": "audio/en/cauliflower.mp3"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
