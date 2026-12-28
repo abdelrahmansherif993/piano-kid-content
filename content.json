@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 1798481358,
+ "version": 1798498716,
  "sections": [
   {
    "id": "words",
@@ -930,8 +930,8 @@
        "en": "Cat",
        "image": "images/cat.jpg",
        "audio": {
-        "ar": "audio/animals/cat.mp3",
-        "en": "audio/animals/cat.mp3"
+        "ar": "audio/ar/cat.mp3",
+        "en": "audio/en/cat.mp3"
        }
       },
       {
@@ -940,8 +940,8 @@
        "en": "Dog",
        "image": "images/dog.jpg",
        "audio": {
-        "ar": "audio/animals/dog.mp3",
-        "en": "audio/animals/dog.mp3"
+        "ar": "audio/ar/dog.mp3",
+        "en": "audio/en/dog.mp3"
        }
       },
       {
@@ -950,8 +950,8 @@
        "en": "Cow",
        "image": "images/cow.jpg",
        "audio": {
-        "ar": "audio/animals/cow.mp3",
-        "en": "audio/animals/cow.mp3"
+        "ar": "audio/ar/cow.mp3",
+        "en": "audio/en/cow.mp3"
        }
       },
       {
@@ -960,8 +960,8 @@
        "en": "Sheep",
        "image": "images/sheep.jpg",
        "audio": {
-        "ar": "audio/animals/sheep.mp3",
-        "en": "audio/animals/sheep.mp3"
+        "ar": "audio/ar/sheep.mp3",
+        "en": "audio/en/sheep.mp3"
        }
       },
       {
@@ -970,8 +970,8 @@
        "en": "Horse",
        "image": "images/horse.jpg",
        "audio": {
-        "ar": "audio/animals/horse.mp3",
-        "en": "audio/animals/horse.mp3"
+        "ar": "audio/ar/horse.mp3",
+        "en": "audio/en/horse.mp3"
        }
       },
       {
@@ -980,8 +980,8 @@
        "en": "Duck",
        "image": "images/duck.jpg",
        "audio": {
-        "ar": "audio/animals/duck.mp3",
-        "en": "audio/animals/duck.mp3"
+        "ar": "audio/ar/duck.mp3",
+        "en": "audio/en/duck.mp3"
        }
       },
       {
@@ -990,8 +990,8 @@
        "en": "Rooster",
        "image": "images/rooster.jpg",
        "audio": {
-        "ar": "audio/animals/rooster.mp3",
-        "en": "audio/animals/rooster.mp3"
+        "ar": "audio/ar/rooster.mp3",
+        "en": "audio/en/rooster.mp3"
        }
       },
       {
@@ -1000,8 +1000,8 @@
        "en": "Lion",
        "image": "images/lion.jpg",
        "audio": {
-        "ar": "audio/animals/lion.mp3",
-        "en": "audio/animals/lion.mp3"
+        "ar": "audio/ar/lion.mp3",
+        "en": "audio/en/lion.mp3"
        }
       },
       {
@@ -1010,8 +1010,8 @@
        "en": "Elephant",
        "image": "images/elephant.jpg",
        "audio": {
-        "ar": "audio/animals/elephant.mp3",
-        "en": "audio/animals/elephant.mp3"
+        "ar": "audio/ar/elephant.mp3",
+        "en": "audio/en/elephant.mp3"
        }
       }
      ]

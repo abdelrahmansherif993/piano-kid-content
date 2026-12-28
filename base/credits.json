@@ -252,67 +252,256 @@
   "source": "https://www.flickr.com/photos/shankaronline/7637731570"
  },
  {
-  "file": "audio/animals/cat.mp3",
+  "file": "audio/ar/cat.mp3",
   "title": "Cat Meow",
   "author": "rickaldo09",
   "license": "CC BY 3.0",
   "source": "https://freesound.org/people/rickaldo09/sounds/327583/"
  },
  {
-  "file": "audio/animals/dog.mp3",
+  "file": "audio/ar/cat.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/cat.mp3",
+  "title": "Cat Meow",
+  "author": "rickaldo09",
+  "license": "CC BY 3.0",
+  "source": "https://freesound.org/people/rickaldo09/sounds/327583/"
+ },
+ {
+  "file": "audio/en/cat.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/dog.mp3",
   "title": "$ DOG - Leo barking close",
   "author": "kennydoug",
   "license": "CC0 1.0",
   "source": "https://freesound.org/people/kennydoug/sounds/485991/"
  },
  {
-  "file": "audio/animals/cow.mp3",
+  "file": "audio/ar/dog.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/dog.mp3",
+  "title": "$ DOG - Leo barking close",
+  "author": "kennydoug",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/kennydoug/sounds/485991/"
+ },
+ {
+  "file": "audio/en/dog.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/cow.mp3",
   "title": "moo",
   "author": "luyinshi6656",
   "license": "CC BY 3.0",
   "source": "https://freesound.org/people/luyinshi6656/sounds/244092/"
  },
  {
-  "file": "audio/animals/sheep.mp3",
+  "file": "audio/ar/cow.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/cow.mp3",
+  "title": "moo",
+  "author": "luyinshi6656",
+  "license": "CC BY 3.0",
+  "source": "https://freesound.org/people/luyinshi6656/sounds/244092/"
+ },
+ {
+  "file": "audio/en/cow.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/sheep.mp3",
   "title": "Sheep BAAAH",
   "author": "Figowitz",
   "license": "CC BY 4.0",
   "source": "https://freesound.org/people/Figowitz/sounds/219404/"
  },
  {
-  "file": "audio/animals/horse.mp3",
+  "file": "audio/ar/sheep.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/sheep.mp3",
+  "title": "Sheep BAAAH",
+  "author": "Figowitz",
+  "license": "CC BY 4.0",
+  "source": "https://freesound.org/people/Figowitz/sounds/219404/"
+ },
+ {
+  "file": "audio/en/sheep.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/horse.mp3",
   "title": "G38-15-Perfect Horse Whinny.wav",
   "author": "craigsmith",
   "license": "CC0 1.0",
   "source": "https://freesound.org/people/craigsmith/sounds/437110/"
  },
  {
-  "file": "audio/animals/duck.mp3",
+  "file": "audio/ar/horse.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/horse.mp3",
+  "title": "G38-15-Perfect Horse Whinny.wav",
+  "author": "craigsmith",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/craigsmith/sounds/437110/"
+ },
+ {
+  "file": "audio/en/horse.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/duck.mp3",
   "title": "Duck Quack",
   "author": "qubodup",
   "license": "CC BY 3.0",
   "source": "https://freesound.org/people/qubodup/sounds/442820/"
  },
  {
-  "file": "audio/animals/rooster.mp3",
+  "file": "audio/ar/duck.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/duck.mp3",
+  "title": "Duck Quack",
+  "author": "qubodup",
+  "license": "CC BY 3.0",
+  "source": "https://freesound.org/people/qubodup/sounds/442820/"
+ },
+ {
+  "file": "audio/en/duck.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/rooster.mp3",
   "title": "brahma-rooster.wav",
   "author": "signorvaso",
   "license": "CC0 1.0",
   "source": "https://freesound.org/people/signorvaso/sounds/154957/"
  },
  {
-  "file": "audio/animals/lion.mp3",
+  "file": "audio/ar/rooster.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/rooster.mp3",
+  "title": "brahma-rooster.wav",
+  "author": "signorvaso",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/signorvaso/sounds/154957/"
+ },
+ {
+  "file": "audio/en/rooster.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/lion.mp3",
   "title": "G12-47-Lions Roaring.wav",
   "author": "craigsmith",
   "license": "CC0 1.0",
   "source": "https://freesound.org/people/craigsmith/sounds/437980/"
  },
  {
-  "file": "audio/animals/elephant.mp3",
+  "file": "audio/ar/lion.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/lion.mp3",
+  "title": "G12-47-Lions Roaring.wav",
+  "author": "craigsmith",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/craigsmith/sounds/437980/"
+ },
+ {
+  "file": "audio/en/lion.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/ar/elephant.mp3",
   "title": "G12-17-Elephant Trumpeting.wav",
   "author": "craigsmith",
   "license": "CC0 1.0",
   "source": "https://freesound.org/people/craigsmith/sounds/437949/"
+ },
+ {
+  "file": "audio/ar/elephant.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
+ },
+ {
+  "file": "audio/en/elephant.mp3",
+  "title": "G12-17-Elephant Trumpeting.wav",
+  "author": "craigsmith",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/craigsmith/sounds/437949/"
+ },
+ {
+  "file": "audio/en/elephant.mp3",
+  "title": "Computer-generated voice",
+  "author": "Chatterbox Multilingual by Resemble AI",
+  "license": "MIT",
+  "source": "https://github.com/resemble-ai/chatterbox"
  },
  {
   "file": "audio/ar/apple.mp3",
