@@ -212,15 +212,21 @@ async function record(button) {
 }
 
 /* Preview */
+// The place behind the keys, like lib/views/widgets/scenery.dart: pastel for the older child, night where the colour is blue or violet.
+function place(hex, baby) {
+  const [r, g, b] = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255), max = Math.max(r, g, b), d = max - Math.min(r, g, b), l = max - d / 2;
+  const hue = !d ? 0 : max === r ? ((g - b) / d + 6) % 6 * 60 : max === g ? ((b - r) / d + 2) * 60 : ((r - g) / d + 4) * 60, sat = d ? d / (1 - Math.abs(2 * l - 1)) : 0;
+  const night = hue > 225 && hue < 280, light = night && !baby ? 0.38 : l + (1 - l) * 0.72;
+  return { night, color: baby ? hex : `hsl(${hue.toFixed()} ${(Math.max(sat, 0.62) * (night ? 60 : 100)).toFixed()}% ${(light * 100).toFixed()}%)` };
+}
 function preview(age = 'toddler', lang = 'ar', at = null) {
   const secs = S.draft.sections.filter(s => !s.hidden), s = at && secs[at[0]], cats = s?.categories.filter(c => !c.hidden), c = cats?.[at[1]];
   const baby = age === 'baby', list = s ? c.items.filter(i => !i.hidden) : secs;
-  const mix = (hex, k) => `color-mix(in srgb, ${hex} ${k}%, #fff)`;
-  const b = s ? (baby ? c.color || s.color : mix(c.color || s.color, 20)) : baby ? '#FFC928' : '#EFE8FF';
+  const spot = place(s ? c.color || s.color : baby ? '#FFC928' : '#6A35C9', baby);
   sheet.innerHTML = `<div class="head"><h2>معاينة</h2><button data-do="close">إغلاق</button></div>
 <div class="row">${[['baby', '٠ - ٢'], ['toddler', '٢ - ٥']].map(([v, t]) => `<button data-p="${v},${lang}" class="${v === age ? 'go' : ''}">${t} سنوات</button>`).join('')}${LANGS.map(v => `<button data-p="${age},${v}" class="${v === lang ? 'go' : ''}">${LANG[v]}</button>`).join('')}</div>
-<div class="phone" dir="${lang === 'ar' ? 'rtl' : 'ltr'}" style="--b:${h(b)}"><div class="grid ${baby && s ? 'baby' : ''}">${list.map((it, i) => `<button class="tile" style="--c:${h(s ? (baby ? '#fff' : KEYS[i % 9]) : it.color)}" data-t="${i}" aria-label="${h(it[lang])}">${pic(it.image || it.cover)}<span class="n">${c?.ordered ? (lang === 'ar' ? count(i + 1) : i + 1) + ' ' : ''}${h(it[lang])}</span></button>`).join('')}</div>
-${s ? `<div class="row"><button data-t="home">الأقسام</button>${cats.length > 1 ? cats.map((x, i) => `<button data-t="c${i}" ${i === at[1] ? 'class="go"' : ''}>${h(x[lang])}</button>`).join('') : ''}</div>` : ''}</div>`;
+<div class="phone ${spot.night ? 'night' : ''}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}" style="--b:${h(spot.color)}"><div class="grid ${baby && s ? 'baby' : ''}">${list.map((it, i) => `<button class="tile" style="--c:${h(s ? (baby ? '#fff' : KEYS[i % 9]) : it.color)}" data-t="${i}" aria-label="${h(it[lang])}">${pic(it.image || it.cover)}<span class="n">${c?.ordered ? (lang === 'ar' ? count(i + 1) : i + 1) + ' ' : ''}${h(it[lang])}</span></button>`).join('')}</div>
+${s ? `<div class="row"><button data-t="home" class="home" aria-label="الأقسام"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.3h2.7V20a1 1 0 0 0 1 1H10v-6h4v6h3.8a1 1 0 0 0 1-1v-8.7h2.7z"/></svg></button>${cats.length > 1 ? cats.map((x, i) => `<button data-t="c${i}" ${i === at[1] ? 'class="go"' : ''}>${h(x[lang])}</button>`).join('') : ''}</div>` : ''}</div>`;
   sheet.onclick = e => {
     const p = e.target.closest('[data-p]'), t = e.target.closest('[data-t]');
     if (p) return preview(...p.dataset.p.split(','), at);
