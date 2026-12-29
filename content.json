@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 1798498716,
+ "version": 1798547043,
  "sections": [
   {
    "id": "words",
@@ -11,8 +11,8 @@
    "categories": [
     {
      "id": "words",
-     "ar": "كلماتي الحلوة",
-     "en": "My good words",
+     "ar": "كلمات نقولها كل يوم",
+     "en": "Words we say every day",
      "cover": "scenes/words/hamd.json",
      "items": [
       {
@@ -21,11 +21,12 @@
        "en": "Bismillah",
        "image": "scenes/words/bismillah.json",
        "say": {
-        "en": "بسم الله"
+        "ar": "بسم الله. نقولها قبل كل عمل.",
+        "en": "بسم الله. We say it before we begin."
        },
        "audio": {
         "ar": "audio/ar/bismillah.mp3",
-        "en": "audio/ar/bismillah.mp3"
+        "en": "audio/en/bismillah.mp3"
        }
       },
       {
@@ -34,11 +35,12 @@
        "en": "Alhamdulillah",
        "image": "scenes/words/hamd.json",
        "say": {
-        "en": "الحمد لله"
+        "ar": "الحمد لله. نشكر الله على كل شيء.",
+        "en": "الحمد لله. We thank Allah for everything."
        },
        "audio": {
         "ar": "audio/ar/hamd.mp3",
-        "en": "audio/ar/hamd.mp3"
+        "en": "audio/en/hamd.mp3"
        }
       },
       {
@@ -47,11 +49,12 @@
        "en": "Subhan Allah",
        "image": "scenes/words/subhan.json",
        "say": {
-        "en": "سبحان الله"
+        "ar": "سبحان الله. نقولها حين نرى خلق الله الجميل.",
+        "en": "سبحان الله. We say it when we see something wonderful."
        },
        "audio": {
         "ar": "audio/ar/subhan.mp3",
-        "en": "audio/ar/subhan.mp3"
+        "en": "audio/en/subhan.mp3"
        }
       },
       {
@@ -60,11 +63,12 @@
        "en": "Allahu Akbar",
        "image": "scenes/words/akbar.json",
        "say": {
-        "en": "الله أكبر"
+        "ar": "الله أكبر. الله أكبر من كل شيء.",
+        "en": "الله أكبر. Allah is greater than everything."
        },
        "audio": {
-        "ar": "audio/ar/takbir.mp3",
-        "en": "audio/ar/takbir.mp3"
+        "ar": "audio/ar/akbar.mp3",
+        "en": "audio/en/akbar.mp3"
        }
       },
       {
@@ -73,11 +77,12 @@
        "en": "Assalamu alaykum",
        "image": "scenes/words/salam.json",
        "say": {
-        "en": "السلام عليكم"
+        "ar": "السلام عليكم. نقولها حين نقابل الناس.",
+        "en": "السلام عليكم. We say it when we meet people."
        },
        "audio": {
         "ar": "audio/ar/salam.mp3",
-        "en": "audio/ar/salam.mp3"
+        "en": "audio/en/salam.mp3"
        }
       },
       {
@@ -86,11 +91,12 @@
        "en": "Masha Allah",
        "image": "scenes/words/mashallah.json",
        "say": {
-        "en": "ما شاء الله"
+        "ar": "ما شاء الله. نقولها حين نرى شيئًا جميلًا.",
+        "en": "ما شاء الله. We say it when we see something beautiful."
        },
        "audio": {
         "ar": "audio/ar/mashallah.mp3",
-        "en": "audio/ar/mashallah.mp3"
+        "en": "audio/en/mashallah.mp3"
        }
       },
       {
@@ -99,11 +105,12 @@
        "en": "In sha Allah",
        "image": "scenes/words/inshallah.json",
        "say": {
-        "en": "إن شاء الله"
+        "ar": "إن شاء الله. نقولها عن شيء سنفعله غدًا.",
+        "en": "إن شاء الله. We say it about something we will do tomorrow."
        },
        "audio": {
         "ar": "audio/ar/inshallah.mp3",
-        "en": "audio/ar/inshallah.mp3"
+        "en": "audio/en/inshallah.mp3"
        }
       },
       {
@@ -112,11 +119,12 @@
        "en": "Jazak Allahu khayran",
        "image": "scenes/words/jazak.json",
        "say": {
-        "en": "جزاك الله خيرًا"
+        "ar": "جزاك الله خيرًا. نقولها لمن يساعدنا.",
+        "en": "جزاك الله خيرًا. We say it to people who help us."
        },
        "audio": {
         "ar": "audio/ar/jazak.mp3",
-        "en": "audio/ar/jazak.mp3"
+        "en": "audio/en/jazak.mp3"
        }
       },
       {
@@ -125,11 +133,12 @@
        "en": "Astaghfirullah",
        "image": "scenes/words/istighfar.json",
        "say": {
-        "en": "أستغفر الله"
+        "ar": "أستغفر الله. نقولها حين نخطئ.",
+        "en": "أستغفر الله. We say it when we make a mistake."
        },
        "audio": {
         "ar": "audio/ar/istighfar.mp3",
-        "en": "audio/ar/istighfar.mp3"
+        "en": "audio/en/istighfar.mp3"
        }
       }
      ]
@@ -145,8 +154,8 @@
    "categories": [
     {
      "id": "day",
-     "ar": "يومي",
-     "en": "My day",
+     "ar": "ماذا نقول في يومنا؟",
+     "en": "What we say in our day",
      "cover": "scenes/day/wake.json",
      "items": [
       {
@@ -155,12 +164,12 @@
        "en": "Waking up",
        "image": "scenes/day/wake.json",
        "say": {
-        "ar": "الحمد لله",
-        "en": "الحمد لله"
+        "ar": "عند الاستيقاظ نقول: الحمد لله.",
+        "en": "When we wake up, we say: الحمد لله."
        },
        "audio": {
-        "ar": "audio/ar/hamd.mp3",
-        "en": "audio/ar/hamd.mp3"
+        "ar": "audio/ar/wake.mp3",
+        "en": "audio/en/wake.mp3"
        }
       },
       {
@@ -169,12 +178,12 @@
        "en": "Before eating",
        "image": "scenes/day/before_eat.json",
        "say": {
-        "ar": "بسم الله",
-        "en": "بسم الله"
+        "ar": "قبل الأكل نقول: بسم الله.",
+        "en": "Before we eat, we say: بسم الله."
        },
        "audio": {
-        "ar": "audio/ar/bismillah.mp3",
-        "en": "audio/ar/bismillah.mp3"
+        "ar": "audio/ar/before_eat.mp3",
+        "en": "audio/en/before_eat.mp3"
        }
       },
       {
@@ -183,12 +192,12 @@
        "en": "After eating",
        "image": "scenes/day/after_eat.json",
        "say": {
-        "ar": "الحمد لله",
-        "en": "الحمد لله"
+        "ar": "بعد الأكل نقول: الحمد لله.",
+        "en": "After we eat, we say: الحمد لله."
        },
        "audio": {
-        "ar": "audio/ar/hamd.mp3",
-        "en": "audio/ar/hamd.mp3"
+        "ar": "audio/ar/after_eat.mp3",
+        "en": "audio/en/after_eat.mp3"
        }
       },
       {
@@ -197,12 +206,12 @@
        "en": "Sneezing",
        "image": "scenes/day/sneeze.json",
        "say": {
-        "ar": "الحمد لله",
-        "en": "الحمد لله"
+        "ar": "عند العطس نقول: الحمد لله.",
+        "en": "When we sneeze, we say: الحمد لله."
        },
        "audio": {
-        "ar": "audio/ar/hamd.mp3",
-        "en": "audio/ar/hamd.mp3"
+        "ar": "audio/ar/sneeze.mp3",
+        "en": "audio/en/sneeze.mp3"
        }
       },
       {
@@ -211,12 +220,12 @@
        "en": "Someone sneezed",
        "image": "scenes/day/yarhamuk.json",
        "say": {
-        "ar": "يرحمك الله",
-        "en": "يرحمك الله"
+        "ar": "لمن عطس وحمد الله نقول: يرحمك الله.",
+        "en": "When someone sneezes, we say: يرحمك الله."
        },
        "audio": {
         "ar": "audio/ar/yarhamuk.mp3",
-        "en": "audio/ar/yarhamuk.mp3"
+        "en": "audio/en/yarhamuk.mp3"
        }
       },
       {
@@ -225,12 +234,12 @@
        "en": "Coming home",
        "image": "scenes/day/enter_home.json",
        "say": {
-        "ar": "السلام عليكم",
-        "en": "السلام عليكم"
+        "ar": "عند دخول البيت نقول: السلام عليكم.",
+        "en": "When we come home, we say: السلام عليكم."
        },
        "audio": {
-        "ar": "audio/ar/salam.mp3",
-        "en": "audio/ar/salam.mp3"
+        "ar": "audio/ar/enter_home.mp3",
+        "en": "audio/en/enter_home.mp3"
        }
       },
       {
@@ -239,12 +248,12 @@
        "en": "In the car",
        "image": "scenes/day/ride.json",
        "say": {
-        "ar": "سبحان الذي سخّر لنا هذا",
-        "en": "سبحان الذي سخّر لنا هذا"
+        "ar": "عند الركوب نقول: سبحان الذي سخر لنا هذا.",
+        "en": "When we ride in the car, we say: سبحان الذي سخر لنا هذا."
        },
        "audio": {
         "ar": "audio/ar/ride.mp3",
-        "en": "audio/ar/ride.mp3"
+        "en": "audio/en/ride.mp3"
        }
       },
       {
@@ -253,12 +262,12 @@
        "en": "Rain",
        "image": "scenes/day/rain.json",
        "say": {
-        "ar": "اللهم صيّبًا نافعًا",
-        "en": "اللهم صيّبًا نافعًا"
+        "ar": "عند المطر نقول: اللهم صيبًا نافعًا.",
+        "en": "When it rains, we say: اللهم صيبًا نافعًا."
        },
        "audio": {
         "ar": "audio/ar/rain.mp3",
-        "en": "audio/ar/rain.mp3"
+        "en": "audio/en/rain.mp3"
        }
       },
       {
@@ -267,12 +276,12 @@
        "en": "Going to sleep",
        "image": "scenes/day/sleep.json",
        "say": {
-        "ar": "باسمك اللهم أموت وأحيا",
-        "en": "باسمك اللهم أموت وأحيا"
+        "ar": "عند النوم نقول: باسمك اللهم أموت وأحيا.",
+        "en": "Before we go to sleep, we say: باسمك اللهم أموت وأحيا."
        },
        "audio": {
         "ar": "audio/ar/sleep.mp3",
-        "en": "audio/ar/sleep.mp3"
+        "en": "audio/en/sleep.mp3"
        }
       }
      ]
@@ -288,74 +297,79 @@
    "categories": [
     {
      "id": "pray",
-     "ar": "الصلوات الخمس",
-     "en": "Five prayers",
+     "ar": "الصلوات الخمس في اليوم",
+     "en": "The five daily prayers",
      "cover": "scenes/pray/fajr.json",
      "ordered": true,
      "items": [
       {
        "id": "fajr",
-       "ar": "الفجر",
+       "ar": "صلاة الفجر",
        "en": "Fajr",
        "image": "scenes/pray/fajr.json",
        "say": {
-        "en": "الفجر"
+        "ar": "صلاة الفجر. ركعتان قبل شروق الشمس.",
+        "en": "صلاة الفجر. The prayer before sunrise."
        },
        "audio": {
         "ar": "audio/ar/fajr.mp3",
-        "en": "audio/ar/fajr.mp3"
+        "en": "audio/en/fajr.mp3"
        }
       },
       {
        "id": "dhuhr",
-       "ar": "الظهر",
+       "ar": "صلاة الظهر",
        "en": "Dhuhr",
        "image": "scenes/pray/dhuhr.json",
        "say": {
-        "en": "الظهر"
+        "ar": "صلاة الظهر. أربع ركعات في وسط النهار.",
+        "en": "صلاة الظهر. The prayer at midday."
        },
        "audio": {
         "ar": "audio/ar/dhuhr.mp3",
-        "en": "audio/ar/dhuhr.mp3"
+        "en": "audio/en/dhuhr.mp3"
        }
       },
       {
        "id": "asr",
-       "ar": "العصر",
+       "ar": "صلاة العصر",
        "en": "Asr",
        "image": "scenes/pray/asr.json",
        "say": {
-        "en": "العصر"
+        "ar": "صلاة العصر. أربع ركعات في آخر النهار.",
+        "en": "صلاة العصر. The prayer in the afternoon."
        },
        "audio": {
         "ar": "audio/ar/asr.mp3",
-        "en": "audio/ar/asr.mp3"
+        "en": "audio/en/asr.mp3"
        }
       },
       {
        "id": "maghrib",
-       "ar": "المغرب",
+       "ar": "صلاة المغرب",
        "en": "Maghrib",
        "image": "scenes/pray/maghrib.json",
        "say": {
-        "en": "المغرب"
+        "ar": "صلاة المغرب. ثلاث ركعات بعد غروب الشمس.",
+        "en": "صلاة المغرب. The prayer after sunset."
        },
        "audio": {
         "ar": "audio/ar/maghrib.mp3",
-        "en": "audio/ar/maghrib.mp3"
+        "en": "audio/en/maghrib.mp3"
        }
       },
       {
        "id": "isha",
-       "ar": "العشاء",
+       "ar": "صلاة العشاء",
        "en": "Isha",
        "image": "scenes/pray/isha.json",
        "say": {
-        "en": "العشاء"
+        "ar": "صلاة العشاء. أربع ركعات في الليل.",
+        "en": "صلاة العشاء. The prayer at night."
        },
        "audio": {
         "ar": "audio/ar/isha.mp3",
-        "en": "audio/ar/isha.mp3"
+        "en": "audio/en/isha.mp3"
        }
       }
      ]
@@ -364,15 +378,15 @@
   },
   {
    "id": "wudu",
-   "ar": "الوضوء",
-   "en": "Wudu",
+   "ar": "خطوات الوضوء",
+   "en": "Steps of wudu",
    "color": "#00838F",
    "cover": "scenes/wudu/wash_face.json",
    "categories": [
     {
      "id": "wudu",
-     "ar": "الوضوء",
-     "en": "Wudu",
+     "ar": "خطوات الوضوء",
+     "en": "Steps of wudu",
      "cover": "scenes/wudu/wash_face.json",
      "ordered": true,
      "items": [
@@ -382,11 +396,12 @@
        "en": "Bismillah",
        "image": "scenes/wudu/bismillah.json",
        "say": {
-        "en": "بسم الله"
+        "ar": "بسم الله. نقولها في أول الوضوء.",
+        "en": "بسم الله. We say it when we start."
        },
        "audio": {
-        "ar": "audio/ar/bismillah.mp3",
-        "en": "audio/ar/bismillah.mp3"
+        "ar": "audio/ar/wudu_bismillah.mp3",
+        "en": "audio/en/wudu_bismillah.mp3"
        }
       },
       {
@@ -397,6 +412,10 @@
        "audio": {
         "ar": "audio/ar/wash_hands.mp3",
         "en": "audio/en/wash_hands.mp3"
+       },
+       "say": {
+        "ar": "غسل الكفين. نغسل أيدينا بالماء ثلاث مرات.",
+        "en": "Wash hands. We wash our hands three times."
        }
       },
       {
@@ -407,6 +426,10 @@
        "audio": {
         "ar": "audio/ar/rinse_mouth.mp3",
         "en": "audio/en/rinse_mouth.mp3"
+       },
+       "say": {
+        "ar": "المضمضة. نغسل الفم بالماء ثلاث مرات.",
+        "en": "Rinse mouth. We rinse our mouth with water, three times."
        }
       },
       {
@@ -417,6 +440,10 @@
        "audio": {
         "ar": "audio/ar/rinse_nose.mp3",
         "en": "audio/en/rinse_nose.mp3"
+       },
+       "say": {
+        "ar": "الاستنشاق. نغسل الأنف بالماء ثلاث مرات.",
+        "en": "Rinse nose. We rinse our nose with water, three times."
        }
       },
       {
@@ -427,6 +454,10 @@
        "audio": {
         "ar": "audio/ar/wash_face.mp3",
         "en": "audio/en/wash_face.mp3"
+       },
+       "say": {
+        "ar": "غسل الوجه. نغسل الوجه كله ثلاث مرات.",
+        "en": "Wash face. We wash our whole face, three times."
        }
       },
       {
@@ -437,6 +468,10 @@
        "audio": {
         "ar": "audio/ar/wash_arms.mp3",
         "en": "audio/en/wash_arms.mp3"
+       },
+       "say": {
+        "ar": "غسل الذراعين. نغسل أيدينا إلى المرفقين ثلاث مرات.",
+        "en": "Wash arms. We wash our arms up to the elbows, three times."
        }
       },
       {
@@ -447,6 +482,10 @@
        "audio": {
         "ar": "audio/ar/wipe_head.mp3",
         "en": "audio/en/wipe_head.mp3"
+       },
+       "say": {
+        "ar": "مسح الرأس. نمسح الرأس بالماء مرةً واحدة.",
+        "en": "Wipe head. We wipe our head with water, one time."
        }
       },
       {
@@ -457,6 +496,10 @@
        "audio": {
         "ar": "audio/ar/wipe_ears.mp3",
         "en": "audio/en/wipe_ears.mp3"
+       },
+       "say": {
+        "ar": "مسح الأذنين. نمسح الأذنين مرةً واحدة.",
+        "en": "Wipe ears. We wipe our ears, one time."
        }
       },
       {
@@ -467,6 +510,10 @@
        "audio": {
         "ar": "audio/ar/wash_feet.mp3",
         "en": "audio/en/wash_feet.mp3"
+       },
+       "say": {
+        "ar": "غسل القدمين. نغسل أقدامنا إلى الكعبين ثلاث مرات.",
+        "en": "Wash feet. We wash our feet up to the ankles, three times."
        }
       }
      ]
@@ -475,15 +522,15 @@
   },
   {
    "id": "salah",
-   "ar": "الصلاة",
-   "en": "How to pray",
+   "ar": "خطوات الصلاة",
+   "en": "Steps of prayer",
    "color": "#6A35C9",
    "cover": "scenes/salah/sujud.json",
    "categories": [
     {
      "id": "salah",
-     "ar": "الصلاة",
-     "en": "How to pray",
+     "ar": "خطوات الصلاة",
+     "en": "Steps of prayer",
      "cover": "scenes/salah/sujud.json",
      "ordered": true,
      "items": [
@@ -495,6 +542,10 @@
        "audio": {
         "ar": "audio/ar/qiyam.mp3",
         "en": "audio/en/qiyam.mp3"
+       },
+       "say": {
+        "ar": "القيام. نقف متجهين إلى القبلة.",
+        "en": "Stand. We stand up straight, and get ready to pray."
        }
       },
       {
@@ -503,12 +554,12 @@
        "en": "Takbir",
        "image": "scenes/salah/takbir.json",
        "say": {
-        "ar": "الله أكبر",
-        "en": "الله أكبر"
+        "ar": "التكبير. نرفع أيدينا ونقول: الله أكبر.",
+        "en": "التكبير. We raise our hands, and say: الله أكبر."
        },
        "audio": {
         "ar": "audio/ar/takbir.mp3",
-        "en": "audio/ar/takbir.mp3"
+        "en": "audio/en/takbir.mp3"
        }
       },
       {
@@ -517,12 +568,12 @@
        "en": "Al-Fatiha",
        "image": "scenes/salah/fatiha.json",
        "say": {
-        "ar": "الحمد لله رب العالمين",
-        "en": "الحمد لله رب العالمين"
+        "ar": "الفاتحة. الحمد لله رب العالمين.",
+        "en": "الفاتحة. We stand, and recite: الحمد لله رب العالمين."
        },
        "audio": {
         "ar": "audio/ar/fatiha.mp3",
-        "en": "audio/ar/fatiha.mp3"
+        "en": "audio/en/fatiha.mp3"
        }
       },
       {
@@ -532,10 +583,11 @@
        "image": "scenes/salah/ruku.json",
        "audio": {
         "ar": "audio/ar/ruku.mp3",
-        "en": "audio/ar/ruku.mp3"
+        "en": "audio/en/ruku.mp3"
        },
        "say": {
-        "en": "الركوع"
+        "ar": "الركوع. نقول: سبحان ربي العظيم.",
+        "en": "الركوع. We bow, and say: سبحان ربي العظيم."
        }
       },
       {
@@ -546,6 +598,10 @@
        "audio": {
         "ar": "audio/ar/rise.mp3",
         "en": "audio/en/rise.mp3"
+       },
+       "say": {
+        "ar": "الرفع من الركوع. نقول: سمع الله لمن حمده.",
+        "en": "Rise. We stand up again, and say: سمع الله لمن حمده."
        }
       },
       {
@@ -555,10 +611,11 @@
        "image": "scenes/salah/sujud.json",
        "audio": {
         "ar": "audio/ar/sujud.mp3",
-        "en": "audio/ar/sujud.mp3"
+        "en": "audio/en/sujud.mp3"
        },
        "say": {
-        "en": "السجود"
+        "ar": "السجود. نقول: سبحان ربي الأعلى.",
+        "en": "السجود. We put our forehead on the ground, and say: سبحان ربي الأعلى."
        }
       },
       {
@@ -569,6 +626,10 @@
        "audio": {
         "ar": "audio/ar/sit.mp3",
         "en": "audio/en/sit.mp3"
+       },
+       "say": {
+        "ar": "الجلوس. نقول: رب اغفر لي.",
+        "en": "Sit. We sit, and say: رب اغفر لي."
        }
       },
       {
@@ -577,12 +638,12 @@
        "en": "Tashahhud",
        "image": "scenes/salah/tashahhud.json",
        "say": {
-        "ar": "التحيات لله",
-        "en": "التحيات لله"
+        "ar": "التشهد. نقول: التحيات لله والصلوات والطيبات.",
+        "en": "التشهد. We sit, and say: التحيات لله والصلوات والطيبات."
        },
        "audio": {
         "ar": "audio/ar/tashahhud.mp3",
-        "en": "audio/ar/tashahhud.mp3"
+        "en": "audio/en/tashahhud.mp3"
        }
       },
       {
@@ -591,12 +652,12 @@
        "en": "Taslim",
        "image": "scenes/salah/taslim.json",
        "say": {
-        "ar": "السلام عليكم ورحمة الله",
-        "en": "السلام عليكم ورحمة الله"
+        "ar": "التسليم. نقول: السلام عليكم ورحمة الله.",
+        "en": "التسليم. We turn our head, and say: السلام عليكم ورحمة الله."
        },
        "audio": {
         "ar": "audio/ar/taslim.mp3",
-        "en": "audio/ar/taslim.mp3"
+        "en": "audio/en/taslim.mp3"
        }
       }
      ]
@@ -612,8 +673,8 @@
    "categories": [
     {
      "id": "pillars",
-     "ar": "أركان الإسلام",
-     "en": "Pillars of Islam",
+     "ar": "أركان الإسلام الخمسة",
+     "en": "The five pillars of Islam",
      "cover": "scenes/pillars/hajj.json",
      "ordered": true,
      "items": [
@@ -623,12 +684,12 @@
        "en": "Shahada",
        "image": "scenes/pillars/shahada.json",
        "say": {
-        "ar": "لا إله إلا الله محمد رسول الله",
-        "en": "لا إله إلا الله محمد رسول الله"
+        "ar": "الشهادتان. أشهد أن لا إله إلا الله، وأشهد أن محمدًا رسول الله.",
+        "en": "الشهادتان. We say: أشهد أن لا إله إلا الله، وأشهد أن محمدًا رسول الله."
        },
        "audio": {
         "ar": "audio/ar/shahada.mp3",
-        "en": "audio/ar/shahada.mp3"
+        "en": "audio/en/shahada.mp3"
        }
       },
       {
@@ -639,6 +700,10 @@
        "audio": {
         "ar": "audio/ar/salah.mp3",
         "en": "audio/en/salah.mp3"
+       },
+       "say": {
+        "ar": "الصلاة. خمس صلوات في كل يوم.",
+        "en": "Prayer. We pray five times every day."
        }
       },
       {
@@ -648,10 +713,11 @@
        "image": "scenes/pillars/zakat.json",
        "audio": {
         "ar": "audio/ar/zakat.mp3",
-        "en": "audio/ar/zakat.mp3"
+        "en": "audio/en/zakat.mp3"
        },
        "say": {
-        "en": "الزكاة"
+        "ar": "الزكاة. نعطي من مالنا للفقراء.",
+        "en": "الزكاة. We give some of our money to the poor."
        }
       },
       {
@@ -661,7 +727,11 @@
        "image": "scenes/pillars/sawm.json",
        "audio": {
         "ar": "audio/ar/sawm.mp3",
-        "en": "audio/en/fasting.mp3"
+        "en": "audio/en/sawm.mp3"
+       },
+       "say": {
+        "ar": "الصوم. نصوم شهر رمضان.",
+        "en": "Fasting. We fast in the month of Ramadan."
        }
       },
       {
@@ -672,6 +742,10 @@
        "audio": {
         "ar": "audio/ar/hajj.mp3",
         "en": "audio/en/hajj.mp3"
+       },
+       "say": {
+        "ar": "الحج. نزور بيت الله في مكة.",
+        "en": "Pilgrimage. We visit the house of Allah in Mecca."
        }
       }
      ]
@@ -687,8 +761,8 @@
    "categories": [
     {
      "id": "manners",
-     "ar": "أخلاقي",
-     "en": "My manners",
+     "ar": "أخلاق المسلم",
+     "en": "Good manners",
      "cover": "scenes/manners/mercy.json",
      "items": [
       {
@@ -699,6 +773,10 @@
        "audio": {
         "ar": "audio/ar/honesty.mp3",
         "en": "audio/en/honesty.mp3"
+       },
+       "say": {
+        "ar": "الصدق. نقول الحقيقة دائمًا.",
+        "en": "Honesty. We always tell the truth."
        }
       },
       {
@@ -709,6 +787,10 @@
        "audio": {
         "ar": "audio/ar/help.mp3",
         "en": "audio/en/help.mp3"
+       },
+       "say": {
+        "ar": "المساعدة. نساعد أبانا وأمنا في البيت.",
+        "en": "Help. We help our mother and father at home."
        }
       },
       {
@@ -719,6 +801,10 @@
        "audio": {
         "ar": "audio/ar/share.mp3",
         "en": "audio/en/share.mp3"
+       },
+       "say": {
+        "ar": "المشاركة. نلعب بألعابنا مع أصدقائنا.",
+        "en": "Share. We play with our toys together with our friends."
        }
       },
       {
@@ -729,6 +815,10 @@
        "audio": {
         "ar": "audio/ar/smile.mp3",
         "en": "audio/en/smile.mp3"
+       },
+       "say": {
+        "ar": "ابتسم. الابتسامة صدقة.",
+        "en": "Smile. A smile is a gift to everyone."
        }
       },
       {
@@ -739,6 +829,10 @@
        "audio": {
         "ar": "audio/ar/clean.mp3",
         "en": "audio/en/clean.mp3"
+       },
+       "say": {
+        "ar": "النظافة. نغسل أسناننا وأيدينا.",
+        "en": "Clean. We brush our teeth and wash our hands."
        }
       },
       {
@@ -749,6 +843,10 @@
        "audio": {
         "ar": "audio/ar/mercy.mp3",
         "en": "audio/en/mercy.mp3"
+       },
+       "say": {
+        "ar": "الرحمة. نعامل الحيوانات بلطف.",
+        "en": "Kindness. We are gentle with animals."
        }
       },
       {
@@ -759,6 +857,10 @@
        "audio": {
         "ar": "audio/ar/thanks.mp3",
         "en": "audio/en/thanks.mp3"
+       },
+       "say": {
+        "ar": "شكرًا لك. نشكر كل من يساعدنا.",
+        "en": "Thank you. We thank everyone who helps us."
        }
       },
       {
@@ -769,6 +871,10 @@
        "audio": {
         "ar": "audio/ar/permission.mp3",
         "en": "audio/en/permission.mp3"
+       },
+       "say": {
+        "ar": "الاستئذان. نطرق الباب قبل أن ندخل.",
+        "en": "Asking first. We knock on the door before we go in."
        }
       },
       {
@@ -779,6 +885,10 @@
        "audio": {
         "ar": "audio/ar/patience.mp3",
         "en": "audio/en/patience.mp3"
+       },
+       "say": {
+        "ar": "الصبر. ننتظر دورنا بهدوء.",
+        "en": "Patience. We wait calmly for our turn."
        }
       }
      ]
@@ -806,6 +916,10 @@
        "audio": {
         "ar": "audio/ar/hilal.mp3",
         "en": "audio/en/hilal.mp3"
+       },
+       "say": {
+        "ar": "الهلال. إذا رأيناه بدأ رمضان.",
+        "en": "Crescent. When we see it, Ramadan begins."
        }
       },
       {
@@ -815,10 +929,11 @@
        "image": "scenes/ramadan/suhoor.json",
        "audio": {
         "ar": "audio/ar/suhoor.mp3",
-        "en": "audio/ar/suhoor.mp3"
+        "en": "audio/en/suhoor.mp3"
        },
        "say": {
-        "en": "السحور"
+        "ar": "السحور. نأكل قبل الفجر.",
+        "en": "السحور. We eat before dawn."
        }
       },
       {
@@ -828,7 +943,11 @@
        "image": "scenes/ramadan/sawm.json",
        "audio": {
         "ar": "audio/ar/siyam.mp3",
-        "en": "audio/en/fasting.mp3"
+        "en": "audio/en/siyam.mp3"
+       },
+       "say": {
+        "ar": "الصيام. لا نأكل ولا نشرب حتى المغرب.",
+        "en": "Fasting. We do not eat or drink until sunset."
        }
       },
       {
@@ -838,10 +957,11 @@
        "image": "scenes/ramadan/iftar.json",
        "audio": {
         "ar": "audio/ar/iftar.mp3",
-        "en": "audio/ar/iftar.mp3"
+        "en": "audio/en/iftar.mp3"
        },
        "say": {
-        "en": "الإفطار"
+        "ar": "الإفطار. نأكل التمر عند المغرب.",
+        "en": "الإفطار. We eat dates at sunset."
        }
       },
       {
@@ -851,10 +971,11 @@
        "image": "scenes/ramadan/tarawih.json",
        "audio": {
         "ar": "audio/ar/tarawih.mp3",
-        "en": "audio/ar/tarawih.mp3"
+        "en": "audio/en/tarawih.mp3"
        },
        "say": {
-        "en": "التراويح"
+        "ar": "التراويح. نصليها في ليالي رمضان.",
+        "en": "التراويح. We pray it on the nights of Ramadan."
        }
       },
       {
@@ -864,10 +985,11 @@
        "image": "scenes/ramadan/quran.json",
        "audio": {
         "ar": "audio/ar/quran.mp3",
-        "en": "audio/ar/quran.mp3"
+        "en": "audio/en/quran.mp3"
        },
        "say": {
-        "en": "القرآن"
+        "ar": "القرآن. كتاب الله الكريم.",
+        "en": "القرآن. It is the book of Allah."
        }
       },
       {
@@ -878,6 +1000,10 @@
        "audio": {
         "ar": "audio/ar/fanous.mp3",
         "en": "audio/en/fanous.mp3"
+       },
+       "say": {
+        "ar": "الفانوس. يضيء ليالي رمضان.",
+        "en": "Lantern. It lights up the nights of Ramadan."
        }
       },
       {
@@ -887,10 +1013,11 @@
        "image": "scenes/ramadan/fitr.json",
        "audio": {
         "ar": "audio/ar/fitr.mp3",
-        "en": "audio/ar/fitr.mp3"
+        "en": "audio/en/fitr.mp3"
        },
        "say": {
-        "en": "زكاة الفطر"
+        "ar": "زكاة الفطر. نعطيها للفقراء قبل العيد.",
+        "en": "زكاة الفطر. We give it to the poor before the feast."
        }
       },
       {
@@ -900,10 +1027,11 @@
        "image": "scenes/ramadan/eid.json",
        "audio": {
         "ar": "audio/ar/eid.mp3",
-        "en": "audio/ar/eid.mp3"
+        "en": "audio/en/eid.mp3"
        },
        "say": {
-        "en": "العيد"
+        "ar": "العيد. نفرح ونقول: عيدكم مبارك.",
+        "en": "العيد. We are happy, and we say: عيدكم مبارك."
        }
       }
      ]
@@ -919,8 +1047,8 @@
    "categories": [
     {
      "id": "animals",
-     "ar": "حيوانات",
-     "en": "Animals",
+     "ar": "أصوات الحيوانات",
+     "en": "Animal sounds",
      "cover": "images/cat.jpg",
      "color": "#1B8F41",
      "items": [
@@ -932,6 +1060,10 @@
        "audio": {
         "ar": "audio/ar/cat.mp3",
         "en": "audio/en/cat.mp3"
+       },
+       "say": {
+        "ar": "هذه قطة. ماذا تقول القطة؟",
+        "en": "Cat. What does the cat say?"
        }
       },
       {
@@ -942,6 +1074,10 @@
        "audio": {
         "ar": "audio/ar/dog.mp3",
         "en": "audio/en/dog.mp3"
+       },
+       "say": {
+        "ar": "كلب. ماذا يقول الكلب؟",
+        "en": "Dog. What does the dog say?"
        }
       },
       {
@@ -952,6 +1088,10 @@
        "audio": {
         "ar": "audio/ar/cow.mp3",
         "en": "audio/en/cow.mp3"
+       },
+       "say": {
+        "ar": "بقرة. ماذا تقول البقرة؟",
+        "en": "Cow. What does the cow say?"
        }
       },
       {
@@ -962,6 +1102,10 @@
        "audio": {
         "ar": "audio/ar/sheep.mp3",
         "en": "audio/en/sheep.mp3"
+       },
+       "say": {
+        "ar": "خروف. ماذا يقول الخروف؟",
+        "en": "Sheep. What does the sheep say?"
        }
       },
       {
@@ -972,6 +1116,10 @@
        "audio": {
         "ar": "audio/ar/horse.mp3",
         "en": "audio/en/horse.mp3"
+       },
+       "say": {
+        "ar": "حصان. ماذا يقول الحصان؟",
+        "en": "Horse. What does the horse say?"
        }
       },
       {
@@ -982,6 +1130,10 @@
        "audio": {
         "ar": "audio/ar/duck.mp3",
         "en": "audio/en/duck.mp3"
+       },
+       "say": {
+        "ar": "بطة. ماذا تقول البطة؟",
+        "en": "Duck. What does the duck say?"
        }
       },
       {
@@ -992,6 +1144,10 @@
        "audio": {
         "ar": "audio/ar/rooster.mp3",
         "en": "audio/en/rooster.mp3"
+       },
+       "say": {
+        "ar": "ديك. ماذا يقول الديك؟",
+        "en": "Rooster. What does the rooster say?"
        }
       },
       {
@@ -1002,6 +1158,10 @@
        "audio": {
         "ar": "audio/ar/lion.mp3",
         "en": "audio/en/lion.mp3"
+       },
+       "say": {
+        "ar": "أسد. ماذا يقول الأسد؟",
+        "en": "Lion. What does the lion say?"
        }
       },
       {
@@ -1012,14 +1172,18 @@
        "audio": {
         "ar": "audio/ar/elephant.mp3",
         "en": "audio/en/elephant.mp3"
+       },
+       "say": {
+        "ar": "الفيل. ماذا يقول الفيل؟",
+        "en": "Elephant. What does the elephant say?"
        }
       }
      ]
     },
     {
      "id": "body",
-     "ar": "الجسم",
-     "en": "Body",
+     "ar": "أجزاء الجسم",
+     "en": "Parts of the body",
      "cover": "images/hand.jpg",
      "color": "#1C7ED6",
      "items": [
@@ -1031,6 +1195,10 @@
        "audio": {
         "ar": "audio/ar/eye.mp3",
         "en": "audio/en/eye.mp3"
+       },
+       "say": {
+        "ar": "عين. أنا أرى بعيني.",
+        "en": "Eye. I see with my eyes."
        }
       },
       {
@@ -1041,6 +1209,10 @@
        "audio": {
         "ar": "audio/ar/nose.mp3",
         "en": "audio/en/nose.mp3"
+       },
+       "say": {
+        "ar": "أنف. أنا أشم بأنفي.",
+        "en": "Nose. I smell with my nose."
        }
       },
       {
@@ -1051,6 +1223,10 @@
        "audio": {
         "ar": "audio/ar/mouth.mp3",
         "en": "audio/en/mouth.mp3"
+       },
+       "say": {
+        "ar": "فم. أنا آكل بفمي.",
+        "en": "Mouth. I eat with my mouth."
        }
       },
       {
@@ -1061,6 +1237,10 @@
        "audio": {
         "ar": "audio/ar/ear.mp3",
         "en": "audio/en/ear.mp3"
+       },
+       "say": {
+        "ar": "أذن. أنا أسمع بأذني.",
+        "en": "Ear. I hear with my ears."
        }
       },
       {
@@ -1071,6 +1251,10 @@
        "audio": {
         "ar": "audio/ar/hand.mp3",
         "en": "audio/en/hand.mp3"
+       },
+       "say": {
+        "ar": "يد. أنا أمسك الكرة بيدي.",
+        "en": "Hand. I hold the ball with my hand."
        }
       },
       {
@@ -1081,6 +1265,10 @@
        "audio": {
         "ar": "audio/ar/foot.mp3",
         "en": "audio/en/foot.mp3"
+       },
+       "say": {
+        "ar": "قدم. أنا أمشي على قدمي.",
+        "en": "Foot. I walk on my feet."
        }
       },
       {
@@ -1091,6 +1279,10 @@
        "audio": {
         "ar": "audio/ar/hair.mp3",
         "en": "audio/en/hair.mp3"
+       },
+       "say": {
+        "ar": "شعر. أنا أمشط شعري.",
+        "en": "Hair. I comb my hair."
        }
       },
       {
@@ -1101,6 +1293,10 @@
        "audio": {
         "ar": "audio/ar/tongue.mp3",
         "en": "audio/en/tongue.mp3"
+       },
+       "say": {
+        "ar": "لسان. أنا أتكلم بلساني.",
+        "en": "Tongue. I talk with my tongue."
        }
       },
       {
@@ -1111,13 +1307,17 @@
        "audio": {
         "ar": "audio/ar/finger.mp3",
         "en": "audio/en/finger.mp3"
+       },
+       "say": {
+        "ar": "إصبع. أنا أشير بإصبعي.",
+        "en": "Finger. I point with my finger."
        }
       }
      ]
     },
     {
      "id": "fruits",
-     "ar": "فواكه",
+     "ar": "الفواكه",
      "en": "Fruits",
      "cover": "images/apple.jpg",
      "color": "#E5342B",
@@ -1130,6 +1330,10 @@
        "audio": {
         "ar": "audio/ar/apple.mp3",
         "en": "audio/en/apple.mp3"
+       },
+       "say": {
+        "ar": "تفاحة. التفاحة حمراء.",
+        "en": "Apple. The apple is red."
        }
       },
       {
@@ -1140,6 +1344,10 @@
        "audio": {
         "ar": "audio/ar/banana.mp3",
         "en": "audio/en/banana.mp3"
+       },
+       "say": {
+        "ar": "موز. الموز أصفر.",
+        "en": "Banana. The banana is yellow."
        }
       },
       {
@@ -1150,6 +1358,10 @@
        "audio": {
         "ar": "audio/ar/orange.mp3",
         "en": "audio/en/orange.mp3"
+       },
+       "say": {
+        "ar": "برتقالة. البرتقالة حلوة ولذيذة.",
+        "en": "Orange. The orange is sweet and juicy."
        }
       },
       {
@@ -1160,6 +1372,10 @@
        "audio": {
         "ar": "audio/ar/strawberry.mp3",
         "en": "audio/en/strawberry.mp3"
+       },
+       "say": {
+        "ar": "فراولة. الفراولة حمراء ولذيذة.",
+        "en": "Strawberry. The strawberry is red and tasty."
        }
       },
       {
@@ -1170,6 +1386,10 @@
        "audio": {
         "ar": "audio/ar/grapes.mp3",
         "en": "audio/en/grapes.mp3"
+       },
+       "say": {
+        "ar": "عنب. العنب حبات صغيرة.",
+        "en": "Grapes. Grapes are small and round."
        }
       },
       {
@@ -1180,6 +1400,10 @@
        "audio": {
         "ar": "audio/ar/watermelon.mp3",
         "en": "audio/en/watermelon.mp3"
+       },
+       "say": {
+        "ar": "بطيخ. البطيخ أحمر من الداخل.",
+        "en": "Watermelon. The watermelon is red inside."
        }
       },
       {
@@ -1190,6 +1414,10 @@
        "audio": {
         "ar": "audio/ar/pineapple.mp3",
         "en": "audio/en/pineapple.mp3"
+       },
+       "say": {
+        "ar": "أناناس. الأناناس حلو ولذيذ.",
+        "en": "Pineapple. The pineapple tastes sweet."
        }
       },
       {
@@ -1200,6 +1428,10 @@
        "audio": {
         "ar": "audio/ar/pear.mp3",
         "en": "audio/en/pear.mp3"
+       },
+       "say": {
+        "ar": "هذه كمثرى. لونها أخضر.",
+        "en": "Pear. The pear is green."
        }
       },
       {
@@ -1210,13 +1442,17 @@
        "audio": {
         "ar": "audio/ar/lemon.mp3",
         "en": "audio/en/lemon.mp3"
+       },
+       "say": {
+        "ar": "ليمون. الليمون طعمه حامض.",
+        "en": "Lemon. The lemon tastes sour."
        }
       }
      ]
     },
     {
      "id": "vegetables",
-     "ar": "خضروات",
+     "ar": "الخضروات",
      "en": "Vegetables",
      "cover": "images/carrot.jpg",
      "color": "#8E24AA",
@@ -1229,6 +1465,10 @@
        "audio": {
         "ar": "audio/ar/carrot.mp3",
         "en": "audio/en/carrot.mp3"
+       },
+       "say": {
+        "ar": "جزر. الأرنب يحب الجزر.",
+        "en": "Carrot. The rabbit loves carrots."
        }
       },
       {
@@ -1239,6 +1479,10 @@
        "audio": {
         "ar": "audio/ar/tomato.mp3",
         "en": "audio/en/tomato.mp3"
+       },
+       "say": {
+        "ar": "طماطم. الطماطم لونها أحمر.",
+        "en": "Tomato. The tomato is red."
        }
       },
       {
@@ -1249,6 +1493,10 @@
        "audio": {
         "ar": "audio/ar/cucumber.mp3",
         "en": "audio/en/cucumber.mp3"
+       },
+       "say": {
+        "ar": "خيار. الخيار لونه أخضر.",
+        "en": "Cucumber. The cucumber is green."
        }
       },
       {
@@ -1259,6 +1507,10 @@
        "audio": {
         "ar": "audio/ar/potato.mp3",
         "en": "audio/en/potato.mp3"
+       },
+       "say": {
+        "ar": "البطاطس. تنمو تحت الأرض.",
+        "en": "Potato. Potatoes grow under the ground."
        }
       },
       {
@@ -1269,6 +1521,10 @@
        "audio": {
         "ar": "audio/ar/onion.mp3",
         "en": "audio/en/onion.mp3"
+       },
+       "say": {
+        "ar": "بصل. البصل له طبقات كثيرة.",
+        "en": "Onion. The onion has many layers."
        }
       },
       {
@@ -1279,6 +1535,10 @@
        "audio": {
         "ar": "audio/ar/corn.mp3",
         "en": "audio/en/corn.mp3"
+       },
+       "say": {
+        "ar": "الذرة. الذرة لونها أصفر.",
+        "en": "Corn. The corn is yellow."
        }
       },
       {
@@ -1289,6 +1549,10 @@
        "audio": {
         "ar": "audio/ar/eggplant.mp3",
         "en": "audio/en/eggplant.mp3"
+       },
+       "say": {
+        "ar": "باذنجان. الباذنجان لونه بنفسجي.",
+        "en": "Eggplant. The eggplant is purple."
        }
       },
       {
@@ -1299,6 +1563,10 @@
        "audio": {
         "ar": "audio/ar/garlic.mp3",
         "en": "audio/en/garlic.mp3"
+       },
+       "say": {
+        "ar": "ثوم. الثوم رائحته قوية.",
+        "en": "Garlic. Garlic has a strong smell."
        }
       },
       {
@@ -1309,6 +1577,10 @@
        "audio": {
         "ar": "audio/ar/cauliflower.mp3",
         "en": "audio/en/cauliflower.mp3"
+       },
+       "say": {
+        "ar": "قرنبيط. القرنبيط لونه أبيض.",
+        "en": "Cauliflower. The cauliflower is white."
        }
       }
      ]

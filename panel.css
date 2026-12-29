@@ -17,7 +17,7 @@ small,.dim{color:var(--dim);font-size:15px}.bad{color:var(--bad)}
 .wait{padding:20vh 16px;text-align:center}
 header{background:var(--main);color:var(--on);padding:14px max(4vw,16px)}
 header>div{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
-header h1{flex:1 1 200px}header small{color:#e2d5ff;display:block}
+header img{width:52px;height:52px;padding:5px;border-radius:16px;background:#fff}.login img{width:112px;margin:auto}header h1{flex:1 1 200px}header small{color:#e2d5ff;display:block}
 header button{background:#7a4fd0;color:#fff}header .go{background:var(--sun);color:#2b2100}
 nav{display:flex;gap:4px;max-width:1240px;margin:auto;padding:12px max(4vw,16px) 0;overflow-x:auto}
 nav button{flex:none;background:none;border-radius:12px}nav [aria-current]{background:var(--soft);color:var(--go)}
@@ -56,6 +56,7 @@ dialog .head{display:flex;gap:12px;align-items:center}dialog .head h2{flex:1}
 .phone.night{background:radial-gradient(circle at 84% 34px,#fff0bd 0 12px,#ffe59a 19px,#ffe9a84d 20px,#ffe9a800 90px),radial-gradient(#fff3c4 1.5px,#0000 2px) 0 0/61px 47px,linear-gradient(var(--b),color-mix(in srgb,var(--b),#fff 22%))}
 .phone::before,.phone::after{content:"";position:absolute;z-index:-1;inset:auto -15% -46px;height:120px;border-radius:50%/100% 100% 0 0;background:color-mix(in srgb,var(--b),#0a0f33 8%)}.phone::after{inset:auto 20% -70px -30%;background:color-mix(in srgb,var(--b),#0a0f33 18%)}
 .phone .grid{gap:12px}.phone .tile{font-size:clamp(11px,3.2vw,15px);transition:transform .25s;background:linear-gradient(color-mix(in srgb,var(--c),#fff 50%),color-mix(in srgb,var(--c),#fff 14%) 6%,var(--c) 60%);box-shadow:0 5px 0 color-mix(in srgb,var(--c),#10163f 26%),0 10px 12px #0b10304d}.phone .tile.hit{transform:scale(1.06)}
+.phone .title{display:block;width:fit-content;max-width:100%;margin:-10px auto 14px;padding:4px 18px;border-radius:99px;background:#fff;box-shadow:0 3px 8px #0b103033}
 .phone .row{margin-top:20px;justify-content:center}.phone .home{width:52px;min-height:52px;padding:0;border-radius:50%;background:#fff;color:#5a2bb8;box-shadow:0 4px 0 #cdd3e0,0 8px 10px #0b10304d}.home svg{display:block;width:30px;margin:auto;fill:currentColor}
 .phone .baby .tile{color:#2b2100;border-radius:24%}.phone .baby .n{padding:4px 12% 0;font-size:.85em}
 canvas{width:min(320px,100%);aspect-ratio:1;border-radius:24px;touch-action:none;cursor:grab;display:block;margin:14px auto 0}

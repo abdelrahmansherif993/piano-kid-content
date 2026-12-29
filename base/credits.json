@@ -1,1458 +1,256 @@
 [
- {
-  "file": "images/cat.jpg",
-  "title": "P6010089",
-  "author": "catgoesmurp",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/34668411@N06/3218723215"
- },
- {
-  "file": "images/dog.jpg",
-  "title": "th_P7020019",
-  "author": "Gilad Rom",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/gilad_rom/647414007"
- },
- {
-  "file": "images/cow.jpg",
-  "title": "Friendly cow",
-  "author": "Victoria Reay",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/vkreay/6195426907"
- },
- {
-  "file": "images/sheep.jpg",
-  "title": "Isle of Harris",
-  "author": "Jimmy MacDonald",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/jimmy_macdonald3/8120175685"
- },
- {
-  "file": "images/horse.jpg",
-  "title": "Caballo",
-  "author": "Weimar Meneses",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/weimar_meneses/6882350532"
- },
- {
-  "file": "images/duck.jpg",
-  "title": "Bath - March 2014",
-  "author": "Chris Street",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/126658590@N05/15310882352"
- },
- {
-  "file": "images/rooster.jpg",
-  "title": "Rooster.",
-  "author": "The 5th Ape",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/jamiecampbell/561493947/"
- },
- {
-  "file": "images/lion.jpg",
-  "title": "Lion",
-  "author": "Rachel Hofton",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/rachels_photo_world/3877134571"
- },
- {
-  "file": "images/elephant.jpg",
-  "title": "Animal Kingdom",
-  "author": "Laura",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/tigergirl/6784856715"
- },
- {
-  "file": "images/eye.jpg",
-  "title": "Sariojo",
-  "author": "Eneas De Troya",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/eneas/4766245349"
- },
- {
-  "file": "images/nose.jpg",
-  "title": "DSC00428",
-  "author": "Jens karlsson",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/chapter3/366385220"
- },
- {
-  "file": "images/mouth.jpg",
-  "title": "Smile",
-  "author": "Miranda Granche",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/mirandagranche/6267947182"
- },
- {
-  "file": "images/ear.jpg",
-  "title": "look at my ear!",
-  "author": "IvanWalsh.com",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/ivanwalsh/4616741091"
- },
- {
-  "file": "images/hand.jpg",
-  "title": "Is this what RSI feels like?",
-  "author": "Ashley Bischoff",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/handcoding/3461863290"
- },
- {
-  "file": "images/foot.jpg",
-  "title": "Baby Feet",
-  "author": "sabianmaggy",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/40765798@N00/2395724643"
- },
- {
-  "file": "images/hair.jpg",
-  "title": "Red Head",
-  "author": "Iain Cameron",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/igcameron/16422945343"
- },
- {
-  "file": "images/tongue.jpg",
-  "title": "The Long Tongue 2",
-  "author": "Mark Mitchell",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/mmitchell/331393033"
- },
- {
-  "file": "images/finger.jpg",
-  "title": "Pimp My Thumbnail",
-  "author": "SidewaysSarah",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/97699489@N00/3799270086"
- },
- {
-  "file": "images/apple.jpg",
-  "title": "το μήλο  apple",
-  "author": "Duncan Hull",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/dullhunk/5453701353"
- },
- {
-  "file": "images/banana.jpg",
-  "title": "banana",
-  "author": "Rennett Stowe",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/tomsaint/3171749726"
- },
- {
-  "file": "images/orange.jpg",
-  "title": "orangish",
-  "author": "syam",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/syamktr/3122512491"
- },
- {
-  "file": "images/strawberry.jpg",
-  "title": "Strawberry",
-  "author": "Adam Naif",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/adamnaif/374435512"
- },
- {
-  "file": "images/grapes.jpg",
-  "title": "Ummm...Grapes. That is all.",
-  "author": "jamesskivington",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/jamesskivington/6142830757"
- },
- {
-  "file": "images/watermelon.jpg",
-  "title": "Watermelon",
-  "author": "Simon Gianoutsos",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/gianouts/5330763573"
- },
- {
-  "file": "images/pineapple.jpg",
-  "title": "13:365 Pineapple Express",
-  "author": "Camera Eye Photography",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/camera_is_a_mirror_with_memory/16273171042"
- },
- {
-  "file": "images/pear.jpg",
-  "title": "Pear on a Tree",
-  "author": "Rennett Stowe",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/tomsaint/6080932705"
- },
- {
-  "file": "images/lemon.jpg",
-  "title": "A lemon growing on a tree outside one of the wineries.",
-  "author": "Mark Doliner",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/markdoliner/15213163675"
- },
- {
-  "file": "images/carrot.jpg",
-  "title": "Las zanahorias de la abuela.",
-  "author": "David Santaolalla",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/santaolalla/6315247165"
- },
- {
-  "file": "images/tomato.jpg",
-  "title": "Tomato Straight Off The Vine",
-  "author": "Audrey",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/audreyjm529/225570639"
- },
- {
-  "file": "images/cucumber.jpg",
-  "title": "09-jul-30",
-  "author": "Paul Joseph",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/sashafatcat/3807004876"
- },
- {
-  "file": "images/potato.jpg",
-  "title": "Al corro de la patata",
-  "author": "David Santaolalla",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/santaolalla/8272182215"
- },
- {
-  "file": "images/onion.jpg",
-  "title": "Onions Still Life",
-  "author": "rawdonfox",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/34739556@N04/8416135053"
- },
- {
-  "file": "images/corn.jpg",
-  "title": "two-color corn",
-  "author": "Rosana Prada",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/zanastardust/1303616796"
- },
- {
-  "file": "images/eggplant.jpg",
-  "title": "Eggplant",
-  "author": "Market Manager",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/37884983@N03/3781936750"
- },
- {
-  "file": "images/garlic.jpg",
-  "title": "Ajo diente de ajo",
-  "author": "Adolfo Calsin",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/adolfocalsin/16080762976"
- },
- {
-  "file": "images/cauliflower.jpg",
-  "title": "Fresh cauliflower",
-  "author": "shankar s.",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/shankaronline/7637731570"
- },
- {
-  "file": "audio/ar/cat.mp3",
-  "title": "Cat Meow",
-  "author": "rickaldo09",
-  "license": "CC BY 3.0",
-  "source": "https://freesound.org/people/rickaldo09/sounds/327583/"
- },
- {
-  "file": "audio/ar/cat.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/cat.mp3",
-  "title": "Cat Meow",
-  "author": "rickaldo09",
-  "license": "CC BY 3.0",
-  "source": "https://freesound.org/people/rickaldo09/sounds/327583/"
- },
- {
-  "file": "audio/en/cat.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/dog.mp3",
-  "title": "$ DOG - Leo barking close",
-  "author": "kennydoug",
-  "license": "CC0 1.0",
-  "source": "https://freesound.org/people/kennydoug/sounds/485991/"
- },
- {
-  "file": "audio/ar/dog.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/dog.mp3",
-  "title": "$ DOG - Leo barking close",
-  "author": "kennydoug",
-  "license": "CC0 1.0",
-  "source": "https://freesound.org/people/kennydoug/sounds/485991/"
- },
- {
-  "file": "audio/en/dog.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/cow.mp3",
-  "title": "moo",
-  "author": "luyinshi6656",
-  "license": "CC BY 3.0",
-  "source": "https://freesound.org/people/luyinshi6656/sounds/244092/"
- },
- {
-  "file": "audio/ar/cow.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/cow.mp3",
-  "title": "moo",
-  "author": "luyinshi6656",
-  "license": "CC BY 3.0",
-  "source": "https://freesound.org/people/luyinshi6656/sounds/244092/"
- },
- {
-  "file": "audio/en/cow.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/sheep.mp3",
-  "title": "Sheep BAAAH",
-  "author": "Figowitz",
-  "license": "CC BY 4.0",
-  "source": "https://freesound.org/people/Figowitz/sounds/219404/"
- },
- {
-  "file": "audio/ar/sheep.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/sheep.mp3",
-  "title": "Sheep BAAAH",
-  "author": "Figowitz",
-  "license": "CC BY 4.0",
-  "source": "https://freesound.org/people/Figowitz/sounds/219404/"
- },
- {
-  "file": "audio/en/sheep.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/horse.mp3",
-  "title": "G38-15-Perfect Horse Whinny.wav",
-  "author": "craigsmith",
-  "license": "CC0 1.0",
-  "source": "https://freesound.org/people/craigsmith/sounds/437110/"
- },
- {
-  "file": "audio/ar/horse.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/horse.mp3",
-  "title": "G38-15-Perfect Horse Whinny.wav",
-  "author": "craigsmith",
-  "license": "CC0 1.0",
-  "source": "https://freesound.org/people/craigsmith/sounds/437110/"
- },
- {
-  "file": "audio/en/horse.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/duck.mp3",
-  "title": "Duck Quack",
-  "author": "qubodup",
-  "license": "CC BY 3.0",
-  "source": "https://freesound.org/people/qubodup/sounds/442820/"
- },
- {
-  "file": "audio/ar/duck.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/duck.mp3",
-  "title": "Duck Quack",
-  "author": "qubodup",
-  "license": "CC BY 3.0",
-  "source": "https://freesound.org/people/qubodup/sounds/442820/"
- },
- {
-  "file": "audio/en/duck.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/rooster.mp3",
-  "title": "brahma-rooster.wav",
-  "author": "signorvaso",
-  "license": "CC0 1.0",
-  "source": "https://freesound.org/people/signorvaso/sounds/154957/"
- },
- {
-  "file": "audio/ar/rooster.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/rooster.mp3",
-  "title": "brahma-rooster.wav",
-  "author": "signorvaso",
-  "license": "CC0 1.0",
-  "source": "https://freesound.org/people/signorvaso/sounds/154957/"
- },
- {
-  "file": "audio/en/rooster.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/lion.mp3",
-  "title": "G12-47-Lions Roaring.wav",
-  "author": "craigsmith",
-  "license": "CC0 1.0",
-  "source": "https://freesound.org/people/craigsmith/sounds/437980/"
- },
- {
-  "file": "audio/ar/lion.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/lion.mp3",
-  "title": "G12-47-Lions Roaring.wav",
-  "author": "craigsmith",
-  "license": "CC0 1.0",
-  "source": "https://freesound.org/people/craigsmith/sounds/437980/"
- },
- {
-  "file": "audio/en/lion.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/elephant.mp3",
-  "title": "G12-17-Elephant Trumpeting.wav",
-  "author": "craigsmith",
-  "license": "CC0 1.0",
-  "source": "https://freesound.org/people/craigsmith/sounds/437949/"
- },
- {
-  "file": "audio/ar/elephant.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/elephant.mp3",
-  "title": "G12-17-Elephant Trumpeting.wav",
-  "author": "craigsmith",
-  "license": "CC0 1.0",
-  "source": "https://freesound.org/people/craigsmith/sounds/437949/"
- },
- {
-  "file": "audio/en/elephant.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/apple.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/asr.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/banana.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/bismillah.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/carrot.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/cauliflower.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/clean.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/corn.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/cucumber.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/dhuhr.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/ear.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/eggplant.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/eid.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/eye.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/fajr.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/fanous.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/fatiha.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/finger.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/fitr.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/foot.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/garlic.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/grapes.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/hair.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/hajj.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/hamd.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/hand.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/help.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/hilal.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/honesty.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/iftar.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/inshallah.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/isha.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/istighfar.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/jazak.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/lemon.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/maghrib.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/mashallah.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/mercy.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/mouth.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/nose.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/onion.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/orange.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/patience.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/pear.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/permission.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/pineapple.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/potato.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/qiyam.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/quran.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/rain.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/ride.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/rinse_mouth.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/rinse_nose.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/rise.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/ruku.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/salah.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/salam.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/sawm.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/shahada.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/share.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/sit.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/siyam.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/sleep.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/smile.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/strawberry.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/subhan.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/suhoor.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/sujud.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/takbir.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/tarawih.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/tashahhud.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/taslim.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/thanks.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/tomato.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/tongue.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/wash_arms.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/wash_face.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/wash_feet.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/wash_hands.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/watermelon.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/wipe_ears.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/wipe_head.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/yarhamuk.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/ar/zakat.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/apple.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/banana.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/carrot.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/cauliflower.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/clean.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/corn.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/cucumber.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/ear.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/eggplant.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/eye.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/fanous.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/fasting.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/finger.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/foot.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/garlic.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/grapes.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/hair.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/hajj.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/hand.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/help.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/hilal.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/honesty.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/lemon.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/mercy.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/mouth.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/nose.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/onion.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/orange.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/patience.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/pear.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/permission.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/pineapple.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/potato.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/qiyam.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/rinse_mouth.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/rinse_nose.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/rise.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/salah.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/share.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/sit.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/smile.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/strawberry.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/thanks.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/tomato.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/tongue.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/wash_arms.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/wash_face.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/wash_feet.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/wash_hands.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/watermelon.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/wipe_ears.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- },
- {
-  "file": "audio/en/wipe_head.mp3",
-  "title": "Computer-generated voice",
-  "author": "Chatterbox Multilingual by Resemble AI",
-  "license": "MIT",
-  "source": "https://github.com/resemble-ai/chatterbox"
- }
+{"file":"images/cat.jpg","title":"P6010089","author":"catgoesmurp","license":"CC BY 2.0","source":"https://www.flickr.com/photos/34668411@N06/3218723215"},
+{"file":"images/dog.jpg","title":"th_P7020019","author":"Gilad Rom","license":"CC BY 2.0","source":"https://www.flickr.com/photos/gilad_rom/647414007"},
+{"file":"images/cow.jpg","title":"Friendly cow","author":"Victoria Reay","license":"CC BY 2.0","source":"https://www.flickr.com/photos/vkreay/6195426907"},
+{"file":"images/sheep.jpg","title":"Isle of Harris","author":"Jimmy MacDonald","license":"CC BY 2.0","source":"https://www.flickr.com/photos/jimmy_macdonald3/8120175685"},
+{"file":"images/horse.jpg","title":"Caballo","author":"Weimar Meneses","license":"CC BY 2.0","source":"https://www.flickr.com/photos/weimar_meneses/6882350532"},
+{"file":"images/duck.jpg","title":"Bath - March 2014","author":"Chris Street","license":"CC BY 2.0","source":"https://www.flickr.com/photos/126658590@N05/15310882352"},
+{"file":"images/rooster.jpg","title":"Rooster.","author":"The 5th Ape","license":"CC BY 2.0","source":"https://www.flickr.com/photos/jamiecampbell/561493947/"},
+{"file":"images/lion.jpg","title":"Lion","author":"Rachel Hofton","license":"CC BY 2.0","source":"https://www.flickr.com/photos/rachels_photo_world/3877134571"},
+{"file":"images/elephant.jpg","title":"Animal Kingdom","author":"Laura","license":"CC BY 2.0","source":"https://www.flickr.com/photos/tigergirl/6784856715"},
+{"file":"images/eye.jpg","title":"Sariojo","author":"Eneas De Troya","license":"CC BY 2.0","source":"https://www.flickr.com/photos/eneas/4766245349"},
+{"file":"images/nose.jpg","title":"DSC00428","author":"Jens karlsson","license":"CC BY 2.0","source":"https://www.flickr.com/photos/chapter3/366385220"},
+{"file":"images/mouth.jpg","title":"Smile","author":"Miranda Granche","license":"CC BY 2.0","source":"https://www.flickr.com/photos/mirandagranche/6267947182"},
+{"file":"images/ear.jpg","title":"look at my ear!","author":"IvanWalsh.com","license":"CC BY 2.0","source":"https://www.flickr.com/photos/ivanwalsh/4616741091"},
+{"file":"images/hand.jpg","title":"Is this what RSI feels like?","author":"Ashley Bischoff","license":"CC BY 2.0","source":"https://www.flickr.com/photos/handcoding/3461863290"},
+{"file":"images/foot.jpg","title":"Baby Feet","author":"sabianmaggy","license":"CC BY 2.0","source":"https://www.flickr.com/photos/40765798@N00/2395724643"},
+{"file":"images/hair.jpg","title":"Red Head","author":"Iain Cameron","license":"CC BY 2.0","source":"https://www.flickr.com/photos/igcameron/16422945343"},
+{"file":"images/tongue.jpg","title":"The Long Tongue 2","author":"Mark Mitchell","license":"CC BY 2.0","source":"https://www.flickr.com/photos/mmitchell/331393033"},
+{"file":"images/finger.jpg","title":"Pimp My Thumbnail","author":"SidewaysSarah","license":"CC BY 2.0","source":"https://www.flickr.com/photos/97699489@N00/3799270086"},
+{"file":"images/apple.jpg","title":"το μήλο  apple","author":"Duncan Hull","license":"CC BY 2.0","source":"https://www.flickr.com/photos/dullhunk/5453701353"},
+{"file":"images/banana.jpg","title":"banana","author":"Rennett Stowe","license":"CC BY 2.0","source":"https://www.flickr.com/photos/tomsaint/3171749726"},
+{"file":"images/orange.jpg","title":"orangish","author":"syam","license":"CC BY 2.0","source":"https://www.flickr.com/photos/syamktr/3122512491"},
+{"file":"images/strawberry.jpg","title":"Strawberry","author":"Adam Naif","license":"CC BY 2.0","source":"https://www.flickr.com/photos/adamnaif/374435512"},
+{"file":"images/grapes.jpg","title":"Ummm...Grapes. That is all.","author":"jamesskivington","license":"CC BY 2.0","source":"https://www.flickr.com/photos/jamesskivington/6142830757"},
+{"file":"images/watermelon.jpg","title":"Watermelon","author":"Simon Gianoutsos","license":"CC BY 2.0","source":"https://www.flickr.com/photos/gianouts/5330763573"},
+{"file":"images/pineapple.jpg","title":"13:365 Pineapple Express","author":"Camera Eye Photography","license":"CC BY 2.0","source":"https://www.flickr.com/photos/camera_is_a_mirror_with_memory/16273171042"},
+{"file":"images/pear.jpg","title":"Pear on a Tree","author":"Rennett Stowe","license":"CC BY 2.0","source":"https://www.flickr.com/photos/tomsaint/6080932705"},
+{"file":"images/lemon.jpg","title":"A lemon growing on a tree outside one of the wineries.","author":"Mark Doliner","license":"CC BY 2.0","source":"https://www.flickr.com/photos/markdoliner/15213163675"},
+{"file":"images/carrot.jpg","title":"Las zanahorias de la abuela.","author":"David Santaolalla","license":"CC BY 2.0","source":"https://www.flickr.com/photos/santaolalla/6315247165"},
+{"file":"images/tomato.jpg","title":"Tomato Straight Off The Vine","author":"Audrey","license":"CC BY 2.0","source":"https://www.flickr.com/photos/audreyjm529/225570639"},
+{"file":"images/cucumber.jpg","title":"09-jul-30","author":"Paul Joseph","license":"CC BY 2.0","source":"https://www.flickr.com/photos/sashafatcat/3807004876"},
+{"file":"images/potato.jpg","title":"Al corro de la patata","author":"David Santaolalla","license":"CC BY 2.0","source":"https://www.flickr.com/photos/santaolalla/8272182215"},
+{"file":"images/onion.jpg","title":"Onions Still Life","author":"rawdonfox","license":"CC BY 2.0","source":"https://www.flickr.com/photos/34739556@N04/8416135053"},
+{"file":"images/corn.jpg","title":"two-color corn","author":"Rosana Prada","license":"CC BY 2.0","source":"https://www.flickr.com/photos/zanastardust/1303616796"},
+{"file":"images/eggplant.jpg","title":"Eggplant","author":"Market Manager","license":"CC BY 2.0","source":"https://www.flickr.com/photos/37884983@N03/3781936750"},
+{"file":"images/garlic.jpg","title":"Ajo diente de ajo","author":"Adolfo Calsin","license":"CC BY 2.0","source":"https://www.flickr.com/photos/adolfocalsin/16080762976"},
+{"file":"images/cauliflower.jpg","title":"Fresh cauliflower","author":"shankar s.","license":"CC BY 2.0","source":"https://www.flickr.com/photos/shankaronline/7637731570"},
+{"file":"audio/ar/after_eat.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/akbar.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/apple.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/asr.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/banana.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/before_eat.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/bismillah.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/carrot.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/cat.mp3","title":"Cat Meow","author":"rickaldo09","license":"CC BY 3.0","source":"https://freesound.org/people/rickaldo09/sounds/327583/"},
+{"file":"audio/ar/cat.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/cauliflower.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/clean.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/corn.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/cow.mp3","title":"moo","author":"luyinshi6656","license":"CC BY 3.0","source":"https://freesound.org/people/luyinshi6656/sounds/244092/"},
+{"file":"audio/ar/cow.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/cucumber.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/dhuhr.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/dog.mp3","title":"$ DOG - Leo barking close","author":"kennydoug","license":"CC0 1.0","source":"https://freesound.org/people/kennydoug/sounds/485991/"},
+{"file":"audio/ar/dog.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/duck.mp3","title":"Duck Quack","author":"qubodup","license":"CC BY 3.0","source":"https://freesound.org/people/qubodup/sounds/442820/"},
+{"file":"audio/ar/duck.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/ear.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/eggplant.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/eid.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/elephant.mp3","title":"G12-17-Elephant Trumpeting.wav","author":"craigsmith","license":"CC0 1.0","source":"https://freesound.org/people/craigsmith/sounds/437949/"},
+{"file":"audio/ar/elephant.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/enter_home.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/eye.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/fajr.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/fanous.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/fatiha.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/finger.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/fitr.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/foot.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/garlic.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/grapes.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/hair.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/hajj.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/hamd.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/hand.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/help.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/hilal.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/honesty.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/horse.mp3","title":"G38-15-Perfect Horse Whinny.wav","author":"craigsmith","license":"CC0 1.0","source":"https://freesound.org/people/craigsmith/sounds/437110/"},
+{"file":"audio/ar/horse.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/iftar.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/inshallah.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/isha.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/istighfar.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/jazak.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/lemon.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/lion.mp3","title":"G12-47-Lions Roaring.wav","author":"craigsmith","license":"CC0 1.0","source":"https://freesound.org/people/craigsmith/sounds/437980/"},
+{"file":"audio/ar/lion.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/maghrib.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/mashallah.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/mercy.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/mouth.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/nose.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/onion.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/orange.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/patience.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/pear.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/permission.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/pineapple.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/potato.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/qiyam.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/quran.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/rain.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/ride.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/rinse_mouth.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/rinse_nose.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/rise.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/rooster.mp3","title":"brahma-rooster.wav","author":"signorvaso","license":"CC0 1.0","source":"https://freesound.org/people/signorvaso/sounds/154957/"},
+{"file":"audio/ar/rooster.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/ruku.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/salah.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/salam.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/sawm.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/shahada.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/share.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/sheep.mp3","title":"Sheep BAAAH","author":"Figowitz","license":"CC BY 4.0","source":"https://freesound.org/people/Figowitz/sounds/219404/"},
+{"file":"audio/ar/sheep.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/sit.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/siyam.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/sleep.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/smile.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/sneeze.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/strawberry.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/subhan.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/suhoor.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/sujud.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/takbir.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/tarawih.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/tashahhud.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/taslim.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/thanks.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/tomato.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/tongue.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/wake.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/wash_arms.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/wash_face.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/wash_feet.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/wash_hands.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/watermelon.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/wipe_ears.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/wipe_head.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/wudu_bismillah.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/yarhamuk.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/ar/zakat.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/after_eat.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/akbar.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/apple.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/asr.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/banana.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/before_eat.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/bismillah.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/carrot.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/cat.mp3","title":"Cat Meow","author":"rickaldo09","license":"CC BY 3.0","source":"https://freesound.org/people/rickaldo09/sounds/327583/"},
+{"file":"audio/en/cat.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/cauliflower.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/clean.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/corn.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/cow.mp3","title":"moo","author":"luyinshi6656","license":"CC BY 3.0","source":"https://freesound.org/people/luyinshi6656/sounds/244092/"},
+{"file":"audio/en/cow.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/cucumber.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/dhuhr.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/dog.mp3","title":"$ DOG - Leo barking close","author":"kennydoug","license":"CC0 1.0","source":"https://freesound.org/people/kennydoug/sounds/485991/"},
+{"file":"audio/en/dog.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/duck.mp3","title":"Duck Quack","author":"qubodup","license":"CC BY 3.0","source":"https://freesound.org/people/qubodup/sounds/442820/"},
+{"file":"audio/en/duck.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/ear.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/eggplant.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/eid.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/elephant.mp3","title":"G12-17-Elephant Trumpeting.wav","author":"craigsmith","license":"CC0 1.0","source":"https://freesound.org/people/craigsmith/sounds/437949/"},
+{"file":"audio/en/elephant.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/enter_home.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/eye.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/fajr.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/fanous.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/fatiha.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/finger.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/fitr.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/foot.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/garlic.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/grapes.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/hair.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/hajj.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/hamd.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/hand.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/help.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/hilal.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/honesty.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/horse.mp3","title":"G38-15-Perfect Horse Whinny.wav","author":"craigsmith","license":"CC0 1.0","source":"https://freesound.org/people/craigsmith/sounds/437110/"},
+{"file":"audio/en/horse.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/iftar.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/inshallah.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/isha.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/istighfar.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/jazak.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/lemon.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/lion.mp3","title":"G12-47-Lions Roaring.wav","author":"craigsmith","license":"CC0 1.0","source":"https://freesound.org/people/craigsmith/sounds/437980/"},
+{"file":"audio/en/lion.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/maghrib.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/mashallah.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/mercy.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/mouth.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/nose.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/onion.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/orange.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/patience.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/pear.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/permission.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/pineapple.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/potato.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/qiyam.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/quran.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/rain.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/ride.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/rinse_mouth.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/rinse_nose.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/rise.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/rooster.mp3","title":"brahma-rooster.wav","author":"signorvaso","license":"CC0 1.0","source":"https://freesound.org/people/signorvaso/sounds/154957/"},
+{"file":"audio/en/rooster.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/ruku.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/salah.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/salam.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/sawm.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/shahada.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/share.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/sheep.mp3","title":"Sheep BAAAH","author":"Figowitz","license":"CC BY 4.0","source":"https://freesound.org/people/Figowitz/sounds/219404/"},
+{"file":"audio/en/sheep.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/sit.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/siyam.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/sleep.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/smile.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/sneeze.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/strawberry.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/subhan.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/suhoor.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/sujud.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/takbir.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/tarawih.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/tashahhud.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/taslim.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/thanks.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/tomato.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/tongue.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/wake.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/wash_arms.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/wash_face.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/wash_feet.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/wash_hands.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/watermelon.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/wipe_ears.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/wipe_head.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/wudu_bismillah.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/yarhamuk.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"},
+{"file":"audio/en/zakat.mp3","title":"Computer-generated voice","author":"Chatterbox Multilingual by Resemble AI","license":"MIT","source":"https://github.com/resemble-ai/chatterbox"}
 ]

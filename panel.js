@@ -75,7 +75,7 @@ const count = n => n.toLocaleString('ar-EG');
 function render() {
   const miss = silent(S.draft).length, d = dirty();
   const tabs = [['home', 'الأقسام'], ['missing', `ناقص تسجيل (${count(miss)})`], ...(S.git ? [['history', 'النسخ السابقة']] : [])];
-  app.innerHTML = `<header><div><h1>لوحة تحكم Piano Kid<small>${d ? 'فيه تعديلات لسه ما اتنشرتش' : 'زي اللي عند الأطفال دلوقتي'}</small></h1>
+  app.innerHTML = `<header><div><img src="logo.svg" alt=""><h1>لوحة تحكم Piano Kid<small>${d ? 'فيه تعديلات لسه ما اتنشرتش' : 'زي اللي عند الأطفال دلوقتي'}</small></h1>
 <button data-do="undo" ${S.undo.length ? '' : 'disabled'}>تراجع</button><button data-do="preview">معاينة</button><button class="go" data-do="publish" ${d ? '' : 'disabled'}>نشر</button></div></header>
 <nav>${tabs.map(([id, t]) => `<button data-do="page" data-v="${id}" ${S.page === id || (id === 'home' && S.page === 'section') ? 'aria-current="page"' : ''}>${t}</button>`).join('')}${S.git ? '<button data-do="logout">خروج</button>' : ''}</nav>
 <div class="page">${PAGES[S.page]()}</div>`;
@@ -90,7 +90,7 @@ const PAGES = {
     const s = section(), c = category();
     return `<div class="top"><button data-do="page" data-v="home">رجوع</button><h2>${h(s.ar)}</h2>${s.categories.length > 1 ? s.categories.map((x, i) => `<button data-do="cat" data-i="${i}" ${i === S.cat ? 'class="go"' : ''}>${h(x.ar)}</button>`).join('') : ''}</div>
 <div class="two"><div class="grid" data-list="items">${c.items.map((it, i) => tile(it, i, { act: 'item', color: KEYS[i % 9], miss: LANGS.filter(l => !it.audio?.[l]).length })).join('')}<button class="tile add" data-do="addItem">زر جديد</button></div>
-<div class="side">${entry('section', s)}${s.categories.length > 1 ? entry('category', c) : ''}
+<div class="side">${entry('section', s)}${s.categories.length > 1 ? entry('category', c) : names('category', c, 'العنوان فوق الصور')}
 <label class="tick"><input type="checkbox" id="ordered" data-set="ordered" data-on="category" ${c.ordered ? 'checked' : ''}>خطوات مترقّمة بالترتيب</label>
 <div class="row"><button data-do="addCategory" ${s.categories.length >= LIMIT.categories ? 'disabled' : ''}>مجموعة جديدة جوه القسم</button></div></div></div>`;
   },
@@ -103,7 +103,8 @@ const PAGES = {
   history: () => '<div class="top"><h2>النسخ السابقة</h2><small>الرجوع بيحط النسخة القديمة كمسودة، ومش بيوصل للأطفال غير لما تنشر.</small></div><ul class="list" id="hist"><li>بيحمّل…</li></ul>',
 };
 const recorder = () => '<button data-do="rec">سجّل</button><button data-do="up">ارفع صوت</button><div class="meter" hidden><i></i></div>';
-const entry = (on, it) => `<h3>${on === 'section' ? 'القسم' : 'المجموعة'}</h3><div class="f" style="margin:0"><label>الاسم بالعربي<input id="${on}-ar" data-set="ar" data-on="${on}" value="${h(it.ar)}" maxlength="40"></label><label>الاسم بالإنجليزي<input id="${on}-en" dir="ltr" data-set="en" data-on="${on}" value="${h(it.en)}" maxlength="40"></label></div>
+const names = (on, it, what) => `<div class="f" style="margin:0"><label>${what} بالعربي<input id="${on}-ar" data-set="ar" data-on="${on}" value="${h(it.ar)}" maxlength="40"></label><label>${what} بالإنجليزي<input id="${on}-en" dir="ltr" data-set="en" data-on="${on}" value="${h(it.en)}" maxlength="40"></label></div>`;
+const entry = (on, it) => `<h3>${on === 'section' ? 'القسم' : 'المجموعة'}</h3>${names(on, it, on === 'section' ? 'الاسم' : 'العنوان فوق الصور')}
 <div class="row"><label class="tick">اللون <input type="color" id="${on}-color" data-set="color" data-on="${on}" value="${h(it.color || section().color)}"></label><button data-do="cover" data-on="${on}">غيّر الغلاف</button></div>
 ${contrast(it.color || section().color) < 3 ? '<p class="bad">اللون فاتح، والاسم الأبيض مش هيبان عليه.</p>' : ''}
 <label class="tick"><input type="checkbox" id="${on}-hidden" data-set="hidden" data-on="${on}" ${it.hidden ? 'checked' : ''}>مخفي عن الأطفال</label>
@@ -225,7 +226,7 @@ function preview(age = 'toddler', lang = 'ar', at = null) {
   const spot = place(s ? c.color || s.color : baby ? '#FFC928' : '#6A35C9', baby);
   sheet.innerHTML = `<div class="head"><h2>معاينة</h2><button data-do="close">إغلاق</button></div>
 <div class="row">${[['baby', '٠ - ٢'], ['toddler', '٢ - ٥']].map(([v, t]) => `<button data-p="${v},${lang}" class="${v === age ? 'go' : ''}">${t} سنوات</button>`).join('')}${LANGS.map(v => `<button data-p="${age},${v}" class="${v === lang ? 'go' : ''}">${LANG[v]}</button>`).join('')}</div>
-<div class="phone ${spot.night ? 'night' : ''}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}" style="--b:${h(spot.color)}"><div class="grid ${baby && s ? 'baby' : ''}">${list.map((it, i) => `<button class="tile" style="--c:${h(s ? (baby ? '#fff' : KEYS[i % 9]) : it.color)}" data-t="${i}" aria-label="${h(it[lang])}">${pic(it.image || it.cover)}<span class="n">${c?.ordered ? (lang === 'ar' ? count(i + 1) : i + 1) + ' ' : ''}${h(it[lang])}</span></button>`).join('')}</div>
+<div class="phone ${spot.night ? 'night' : ''}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}" style="--b:${h(spot.color)}">${s ? `<b class="title" style="color:${h(c.color || s.color)}">${h(c[lang])}</b>` : ''}<div class="grid ${baby && s ? 'baby' : ''}">${list.map((it, i) => `<button class="tile" style="--c:${h(s ? (baby ? '#fff' : KEYS[i % 9]) : it.color)}" data-t="${i}" aria-label="${h(it[lang])}">${pic(it.image || it.cover)}<span class="n">${c?.ordered ? (lang === 'ar' ? count(i + 1) : i + 1) + ' ' : ''}${h(it[lang])}</span></button>`).join('')}</div>
 ${s ? `<div class="row"><button data-t="home" class="home" aria-label="الأقسام"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 11.3h2.7V20a1 1 0 0 0 1 1H10v-6h4v6h3.8a1 1 0 0 0 1-1v-8.7h2.7z"/></svg></button>${cats.length > 1 ? cats.map((x, i) => `<button data-t="c${i}" ${i === at[1] ? 'class="go"' : ''}>${h(x[lang])}</button>`).join('') : ''}</div>` : ''}</div>`;
   sheet.onclick = e => {
     const p = e.target.closest('[data-p]'), t = e.target.closest('[data-t]');
@@ -235,6 +236,7 @@ ${s ? `<div class="row"><button data-t="home" class="home" aria-label="الأق�
     if (v === 'home') { player.pause(); return preview(age, lang); }
     if (v[0] === 'c') return preview(age, lang, [at[0], +v.slice(1)]);
     if (!s) return preview(age, lang, [+v, 0]);
+    if (!player.paused) return; // like the app: a sound is heard to its end
     move(t.querySelector('.pic')); t.classList.add('hit'); setTimeout(() => t.classList.remove('hit'), 300);
     if (list[v].audio?.[lang]) play(list[v].audio[lang]); else { player.pause(); toast('الزر ده لسه من غير صوت'); }
   };
@@ -340,10 +342,11 @@ document.addEventListener('change', e => {
   if (t.dataset.set) {
     const [l, i] = holder(on), k = t.dataset.set, v = t.type === 'checkbox' ? t.checked : t.value.trim();
     change(() => {
-      const it = l[i];
+      const it = l[i], was = it[k];
       if (v === false) delete it[k]; else it[k] = v;
-      const only = on === 'section' && it.categories.length === 1;
-      if (only && k !== 'hidden') it.categories[0][k] = v; // a single group is the section itself
+      const one = on === 'section' && it.categories.length === 1 && it.categories[0];
+      // A single group is the section itself, but its title can be longer.
+      if (one && (k === 'color' || (LANGS.includes(k) && one[k] === was))) one[k] = v;
     });
     if (on === 'item') sheet.querySelector('h2').textContent = l[i].ar || 'زر جديد';
   } else if (t.dataset.say) {
@@ -370,7 +373,7 @@ addEventListener('beforeunload', () => recording?.end());
 /* Coming in */
 function login(message = '') {
   const m = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i), guess = m ? `${m[1]}/${location.pathname.split('/')[1] || location.hostname}` : '';
-  app.innerHTML = `<form class="login"><h1>لوحة تحكم Piano Kid</h1><p>ادخل بمفتاح GitHub بتاعك. المفتاح بيتبعت لـ GitHub بس.</p>
+  app.innerHTML = `<form class="login"><img src="logo.svg" alt=""><h1>لوحة تحكم Piano Kid</h1><p>ادخل بمفتاح GitHub بتاعك. المفتاح بيتبعت لـ GitHub بس.</p>
 <label>المستودع<input id="repo" dir="ltr" required pattern="[A-Za-z0-9_.\\-]+/[A-Za-z0-9_.\\-]+" placeholder="name/piano-kid-content" value="${h(guess)}"></label>
 <label>المفتاح<input id="token" dir="ltr" type="password" required autocomplete="off" placeholder="github_pat_…"></label>
 <label class="tick"><input type="checkbox" id="stay">افتكرني على الجهاز ده (جهازي أنا بس)</label>
